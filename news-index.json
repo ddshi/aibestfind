@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-11-29",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-29",
+    "titleZh": "AI资讯晚报 | 2026-11-29",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-29",
+    "slug": "news-2026-11-29-evening",
+    "headlines": [
+      "1. Data Centers Are Driving a U.S. Natural-Gas Boom",
+      "2. Data Centers Are Getting Their Own Natural-Gas Power Plants",
+      "3. The Next Generation of Bionic Hands Is Here—and They Can Feel",
+      "4. How Cutting-Edge Prosthetics Can Help Probe the Human Mind",
+      "5. AI Is Straining America's Open Records Systems",
+      "6. Our 2027 Innovators Under 35 Competition Is Now Open",
+      "7. The Download: Better Bionic Hands and AI's Natural-Gas Boom",
+      "8. The Download: AI Swamping Open Records, and Firefighting for Permafrost",
+      "9. The Download: AI's Gas Power Boom and a Consciousness Reality Check",
+      "10. The Download: Innovators Under 35 Nominations Are Open, and a Bionic Window into the Mind"
+    ]
+  },
+  {
+    "date": "2026-11-29",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-29",
@@ -1263,28 +1284,6 @@
       "8. 1Password Launches a Way for AI Agents to Log In on Your Behalf Without Seeing Your Password",
       "9. Uber Rival inDrive Eyes 2027 Robotaxi Tests in Central Asia with Pony AI and Nvidia",
       "10. Canva Releases Its First Image Generation Model"
-    ]
-  },
-  {
-    "date": "2026-10-25",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-10-25",
-    "titleZh": "AI资讯早报 | 2026-10-25",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-10-25",
-    "slug": "news-2026-10-25-morning",
-    "headlines": [
-      "1. OpenAI Working on New $30B Raise at $1.25T Valuation Ahead of IPO",
-      "2. OpenAI Says It Will No Longer Train Its AI Models on the Live Internet, Citing \"Significant Risks\"",
-      "3. Microsoft's Mustafa Suleyman Says Its AI Outperforms Doctors on Hard Cases as He Chases \"Medical Superintelligence\"",
-      "4. Uber Puts All 30,000 Employees on ChatGPT Work",
-      "5. 1Password Launches a Way for AI Agents to Log In on Your Behalf Without Seeing Your Password",
-      "6. Left Alone with Nothing to Do, AI Agents Started Playing",
-      "7. Block's New Voice Model Sounds Eerily Human",
-      "8. Forced to Pick, Grok's AI Model Chooses Republicans. OpenAI's Picks Democrats.",
-      "9. Uber Rival inDrive Eyes 2027 Robotaxi Tests in Central Asia with Pony AI and Nvidia",
-      "10. Canva Releases Its First Image Generation Model",
-      "Also Worth Watching"
     ]
   }
 ]
