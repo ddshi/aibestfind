@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-11-30",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-30",
+    "titleZh": "AI资讯早报 | 2026-11-30",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-30",
+    "slug": "news-2026-11-30-morning",
+    "headlines": [
+      "1. Data Centers Are Getting Their Own Natural Gas Power Plants",
+      "2. AI Is Straining America's Open Records Systems",
+      "3. The Next Generation of Bionic Hands Is Here—and They Can Feel",
+      "4. How Cutting-Edge Prosthetics Can Help Probe the Human Mind",
+      "5. How Data Centers Are Driving a US Natural-Gas Boom",
+      "6. MIT Technology Review Opens 2027 Innovators Under 35 Nominations",
+      "7. The Download: AI Swamping Open Records, and Firefighting for Permafrost",
+      "8. The Download: Better Bionic Hands and AI's Natural-Gas Boom",
+      "9. The Download: AI's Gas Power Boom and a Consciousness Reality Check"
+    ]
+  },
+  {
     "date": "2026-11-29",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1262,27 +1282,6 @@
       "7. 1Password Lets AI Agents Log In on Your Behalf — Without Seeing Your Password",
       "8. The AI Graveyard: A Running List of Projects and Startups That Didn't Make It",
       "9. inDrive Eyes 2027 Robotaxi Tests in Central Asia with Pony AI and Nvidia",
-      "10. Canva Releases Its First Image Generation Model"
-    ]
-  },
-  {
-    "date": "2026-10-26",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-26",
-    "titleZh": "AI资讯晚报 | 2026-10-26",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-26",
-    "slug": "news-2026-10-26-evening",
-    "headlines": [
-      "1. OpenAI Working on New $30B Raise at $1.25T Valuation Ahead of IPO",
-      "2. OpenAI Says It Will No Longer Train Its AI Models on the Live Internet, Citing \"Significant Risks\"",
-      "3. AI Delivers 'Zero Financial Payoff' to Most Companies, Apollo Economist Says",
-      "4. Microsoft's Mustafa Suleyman Says Its AI Outperforms Doctors on Hard Cases as He Chases 'Medical Superintelligence'",
-      "5. Block's New Voice Model Sounds Eerily Human",
-      "6. The AI Graveyard: A Running List of Projects and Startups That Didn't Make It",
-      "7. Forced to Pick, Grok's AI Model Chooses Republicans. OpenAI's Picks Democrats.",
-      "8. 1Password Launches a Way for AI Agents to Log In on Your Behalf Without Seeing Your Password",
-      "9. Uber Rival inDrive Eyes 2027 Robotaxi Tests in Central Asia with Pony AI and Nvidia",
       "10. Canva Releases Its First Image Generation Model"
     ]
   }
