@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-11-30",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-30",
+    "titleZh": "AI资讯晚报 | 2026-11-30",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-30",
+    "slug": "news-2026-11-30-evening",
+    "headlines": [
+      "1. Data Centers Are Fueling a US Natural-Gas Boom",
+      "2. AI Is Straining America's Open Records Systems",
+      "3. The Next Generation of Bionic Hands Can Feel",
+      "4. How Cutting-Edge Prosthetics Help Probe the Human Mind",
+      "5. AI Learns From Us. How Can We Learn From AI?",
+      "6. The Download: AI's Gas Power Boom and a Consciousness Reality Check",
+      "7. The Download: AI Swamping Open Records, and Firefighting for Permafrost",
+      "8. The Download: Better Bionic Hands and AI's Natural-Gas Boom",
+      "9. Our 2027 Innovators Under 35 Competition Is Now Open",
+      "10. The Download: Innovators Under 35 Nominations Open, and a Bionic Window Into the Mind"
+    ]
+  },
+  {
+    "date": "2026-11-30",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-30",
@@ -1262,27 +1283,6 @@
       "8. Block's New Voice Model Sounds Eerily Human",
       "9. Forced to Pick, Grok's AI Model Chooses Republicans. OpenAI's Picks Democrats.",
       "10. The AI Graveyard: A Running List of Projects and Startups That Didn't Make It"
-    ]
-  },
-  {
-    "date": "2026-10-26",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-10-26",
-    "titleZh": "AI资讯早报 | 2026-10-26",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-10-26",
-    "slug": "news-2026-10-26-morning",
-    "headlines": [
-      "1. OpenAI Reportedly Raising $30B at $1.25T Valuation Ahead of IPO",
-      "2. OpenAI to Stop Training Models on the Live Internet, Citing \"Significant Risks\"",
-      "3. Apollo Economist: AI Delivers \"Zero Financial Payoff\" to Most Companies",
-      "4. Grok Releases First Seven Minutes of AI-Generated \"Odyssey\"",
-      "5. Block's New Voice Model Sounds Eerily Human",
-      "6. Forced to Pick, Grok's Model Chooses Republicans; OpenAI's Picks Democrats",
-      "7. 1Password Lets AI Agents Log In on Your Behalf — Without Seeing Your Password",
-      "8. The AI Graveyard: A Running List of Projects and Startups That Didn't Make It",
-      "9. inDrive Eyes 2027 Robotaxi Tests in Central Asia with Pony AI and Nvidia",
-      "10. Canva Releases Its First Image Generation Model"
     ]
   }
 ]
