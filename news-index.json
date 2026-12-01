@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-01",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-01",
+    "titleZh": "AI资讯早报 | 2026-12-01",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-01",
+    "slug": "news-2026-12-01-morning",
+    "headlines": [
+      "1. AI Has Helped Crack the No. 1 Problem in Math. What Now?",
+      "2. What You Need to Know About AI's Potential Threat to Encryption",
+      "3. The Download: AI's Prediction Revolution and Starlink's Iran Controversy",
+      "4. Greater Zurich: A Frontier Lab for Physical AI",
+      "5. AI Learns From Us. How Can We Learn From AI?",
+      "6. How Cutting-Edge Prosthetics Can Help Probe the Human Mind",
+      "7. The Next Generation of Bionic Hands Is Here—and They Can Feel",
+      "8. The Download: Better Bionic Hands and AI's Natural-Gas Boom",
+      "9. Our 2027 Innovators Under 35 Competition Is Now Open",
+      "10. The Download: Innovators Under 35 Nominations Are Open, and a Bionic Window Into the Mind"
+    ]
+  },
+  {
     "date": "2026-11-30",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1262,27 +1283,6 @@
       "8. The Focus on AI Safety Disasters Ignores Everyday Harms",
       "9. Will the Real Anthropic Please Stand Up",
       "10. Forced to Pick, Grok's AI Model Chooses Republicans. OpenAI's Picks Democrats."
-    ]
-  },
-  {
-    "date": "2026-10-27",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-27",
-    "titleZh": "AI资讯晚报 | 2026-10-27",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-27",
-    "slug": "news-2026-10-27-evening",
-    "headlines": [
-      "1. Anthropic Officially Files for Its Public Debut",
-      "2. Anthropic's IPO Filing Reveals Its Strategy for Keeping Enterprise Customers Hooked",
-      "3. SpaceX Locks In $40B GPU Financing Deal With Apollo",
-      "4. OpenAI Says It Will No Longer Train Its AI Models on the Live Internet, Citing 'Significant Risks'",
-      "5. AI Delivers 'Zero Financial Payoff' to Most Companies, Apollo Economist Says",
-      "6. The Focus on AI Safety Disasters Ignores Everyday Harms",
-      "7. Will the Real Anthropic Please Stand Up",
-      "8. Block's New Voice Model Sounds Eerily Human",
-      "9. Forced to Pick, Grok's AI Model Chooses Republicans. OpenAI's Picks Democrats.",
-      "10. The AI Graveyard: A Running List of Projects and Startups That Didn't Make It"
     ]
   }
 ]
