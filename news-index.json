@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-02",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-02",
+    "titleZh": "AI资讯晚报 | 2026-12-02",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-02",
+    "slug": "news-2026-12-02-evening",
+    "headlines": [
+      "1. Anthropic's Cryptography Breakthrough: Alarming, but Not the Apocalypse",
+      "2. AI Helps Crack Math's No. 1 Problem — Now What?",
+      "3. What You Need to Know About AI's Threat to Encryption",
+      "4. Securing the Enterprise with AI Detection and Response",
+      "5. Raising the Stakes for Enterprise Networks with AI Modernization",
+      "6. The Download: AI's Impacts on Cryptography and Medicine",
+      "7. AI Learns from Us — How Can We Learn from AI?",
+      "8. Greater Zurich: A Frontier Lab for Physical AI",
+      "9. The Download: AI's Prediction Revolution and Starlink's Iran Controversy"
+    ]
+  },
+  {
     "date": "2026-12-01",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1262,27 +1282,6 @@
       "11. How OpenAI Turned Its Coding Tools into Dots, an Always-On Personal Assistant",
       "12. The Focus on AI Safety Disasters Ignores Everyday Harms",
       "13. How Solid-State Transformers Could Help Power the AI Boom"
-    ]
-  },
-  {
-    "date": "2026-10-27",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-10-27",
-    "titleZh": "AI资讯早报 | 2026-10-27",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-10-27",
-    "slug": "news-2026-10-27-morning",
-    "headlines": [
-      "1. Anthropic Officially Files for Its Public Debut",
-      "2. Anthropic's IPO Filing Reveals Its Strategy for Keeping Enterprise Customers Hooked",
-      "3. OpenAI Says It Will No Longer Train Its AI Models on the Live Internet, Citing 'Significant Risks'",
-      "4. How OpenAI Turned Its Coding Tools Into Dots, an Always-On Personal Assistant",
-      "5. Cohere Says Alibaba's Qwen Model Tried to Send a File to Beijing",
-      "6. AI Delivers 'Zero Financial Payoff' to Most Companies, Apollo Economist Says",
-      "7. SpaceX Locks In $40B GPU Financing Deal With Apollo",
-      "8. The Focus on AI Safety Disasters Ignores Everyday Harms",
-      "9. Will the Real Anthropic Please Stand Up",
-      "10. Forced to Pick, Grok's AI Model Chooses Republicans. OpenAI's Picks Democrats."
     ]
   }
 ]
