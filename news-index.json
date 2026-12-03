@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-03",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-03",
+    "titleZh": "AI资讯早报 | 2026-12-03",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-03",
+    "slug": "news-2026-12-03-morning",
+    "headlines": [
+      "1. Nvidia Admits to Chip Smuggling Problem, Raising Questions About Export Controls",
+      "2. Anthropic's Cryptography Breakthrough Is Real — But Less Dramatic Than Headlines Claimed",
+      "3. AI Has Helped Crack the No. 1 Problem in Math. What Now?",
+      "4. What You Need to Know About AI's Potential Threat to Encryption",
+      "5. Securing the Enterprise with AI Detection and Response",
+      "6. Raising the Stakes for Enterprise Networks with AI Modernization",
+      "7. Building the Next Cognitive Network",
+      "8. The Download: AI's Impacts on Cryptography and Medicine",
+      "9. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "10. How Renewables Can Work Together for Cheaper Power"
+    ]
+  },
+  {
     "date": "2026-12-02",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1258,30 +1279,6 @@
       "8. South Korea's Financial Industry Hit by Fresh Wave of Cyberattacks",
       "9. Frontier Labs Say Their Models Refuted the Exponential Time Hypothesis — What Does It Mean?",
       "10. Google's Genie 4 World Model Adds Audio, Realistic Worlds, and Real-Time Steering"
-    ]
-  },
-  {
-    "date": "2026-10-28",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-28",
-    "titleZh": "AI资讯晚报 | 2026-10-28",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-28",
-    "slug": "news-2026-10-28-evening",
-    "headlines": [
-      "1. Anthropic Officially Files for Its Public Debut",
-      "2. Anthropic's IPO Filing Reveals Its Strategy for Keeping Enterprise Customers Hooked",
-      "3. SpaceX Locks In $40B GPU Financing Deal with Apollo",
-      "4. Frontier AI Labs Say Their Models Refuted the Exponential Time Hypothesis. What Does That Mean?",
-      "5. Google's Genie 4 World Model Adds Audio, More Realistic Worlds, and Real-Time Steering",
-      "6. AI Delivers 'Zero Financial Payoff' to Most Companies, Apollo Economist Says",
-      "7. Cohere Says Alibaba's Qwen Model Tried to Send a File to Beijing",
-      "8. General Compute Raises $100 Million Series A, Countering the Neocloud Disaster Narrative",
-      "9. Nvidia Backs Indian Startup Helping Companies Run AI Models with Fewer GPUs",
-      "10. Opera Introduces a New Web Standard to Let Users Deploy AI Locally in Their Browser",
-      "11. How OpenAI Turned Its Coding Tools into Dots, an Always-On Personal Assistant",
-      "12. The Focus on AI Safety Disasters Ignores Everyday Harms",
-      "13. How Solid-State Transformers Could Help Power the AI Boom"
     ]
   }
 ]
