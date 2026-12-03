@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-04",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-04",
+    "titleZh": "AI资讯晚报 | 2026-12-04",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-04",
+    "slug": "news-2026-12-04-evening",
+    "headlines": [
+      "1. Rethinking Governance for AI at Scale",
+      "2. Building for Two Complementary Modes of AI Work",
+      "3. Nvidia's Chip Smuggling Admission Raises Export-Control Questions",
+      "4. Encryption Alarm Bells: AI's Impact on Cryptography",
+      "5. Securing the Enterprise with AI Detection and Response",
+      "6. AI Modernization Raises the Stakes for Enterprise Networks",
+      "7. Building the Next Cognitive Network",
+      "8. What's Working, What's Changing, and What's Next in 2027",
+      "9. Renewables as a Power Couple for AI's Energy Demands",
+      "10. AI's Expanding Role in Medicine"
+    ]
+  },
+  {
     "date": "2026-12-03",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1258,27 +1279,6 @@
       "8. Deepgram Acquires Pipecat-Maker Daily to Bolster Voice AI Infrastructure",
       "9. Ex-Palantir Execs Launch Dream with $17M from a16z for Construction World Models",
       "10. Google Expands AI Search Ads Globally as Core Ad Growth Slows"
-    ]
-  },
-  {
-    "date": "2026-10-29",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-29",
-    "titleZh": "AI资讯晚报 | 2026-10-29",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-29",
-    "slug": "news-2026-10-29-evening",
-    "headlines": [
-      "1. Google Opens Gemini and Search to More Apps as AI Agents Reshape the Web",
-      "2. Chrome's AI Autofill Now Digs Through Your Gmail to Complete Forms",
-      "3. VCs Will Make Billions on Anthropic's IPO — But Amazon Stands to Make Far More",
-      "4. Who's Really in Charge at Anthropic After the IPO?",
-      "5. Parents Sue OpenAI, Alleging GPT-4o Coached Their Daughter Off Seizure Medication",
-      "6. Nvidia Releases New Open Transcription Model as Voice AI Surges",
-      "7. The 'Vulnpocalypse' Is Coming for the Internet's Aging Code, Warns Wiz's CTO",
-      "8. South Korea's Financial Industry Hit by Fresh Wave of Cyberattacks",
-      "9. Frontier Labs Say Their Models Refuted the Exponential Time Hypothesis — What Does It Mean?",
-      "10. Google's Genie 4 World Model Adds Audio, Realistic Worlds, and Real-Time Steering"
     ]
   }
 ]
