@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-05",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-05",
+    "titleZh": "AI资讯早报 | 2026-12-05",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-05",
+    "slug": "news-2026-12-05-morning",
+    "headlines": [
+      "1. AI Is Hijacking the Drug Industry From the Inside",
+      "2. Rethinking Governance for AI at Scale",
+      "3. Building for Two Complementary Modes of AI Work",
+      "4. The Download: Nvidia's Chip Smuggling Admission and the Noise Hurting Animals",
+      "5. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "6. Building the Next Cognitive Network",
+      "7. The Download: Air-Breathing Satellites and AI's Drug Industry Takeover",
+      "8. Air-Breathing Engines Are in a Race for the Lowest Earth Orbits",
+      "9. How Renewables Can Work Together for Cheaper Power",
+      "10. The Download: A Renewables Power Couple and Encryption Alarm Bells"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1257,28 +1278,6 @@
       "Zest's New AI Agent Finds Restaurants and Books Reservations Over Text",
       "Theranos Whistleblower Tyler Shultz Warns the AI Boom Is 'a Great Opportunity to Go Deceive People'",
       "Ollie, a Privacy-Focused AI Assistant, Is Shutting Down"
-    ]
-  },
-  {
-    "date": "2026-10-31",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-31",
-    "titleZh": "AI资讯晚报 | 2026-10-31",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-31",
-    "slug": "news-2026-10-31-evening",
-    "headlines": [
-      "1. Mistral Releases Weights for Trillion-Parameter Model, Targeting Cybersecurity",
-      "2. Google's First Data Center Satellite Is Online and Writing Poetry",
-      "3. Theranos Whistleblower Tyler Shultz Warns the AI Boom Is \"a Great Opportunity to Go Deceive People\"",
-      "4. AWS Will Be a $1T Business, Jassy Says — But First, It Will Spend Big",
-      "5. DoorDash Says It's Only Received \"Several Hundred\" Orders from AI Agents",
-      "6. US Investigated Chinese Spy Plot Aimed at Nvidia CEO",
-      "7. As Search Traffic Dries Up, Reddit Shifts to a Logged-In Experience",
-      "8. OpenAI-Backed Thrive Holdings Acquires ADT",
-      "9. Eating Disorders Are on the Rise. GLP-1s Could Make Things Worse.",
-      "10. Meta Quietly Launches an AI Fashion App Called Style Sketch",
-      "Also Worth Watching"
     ]
   }
 ]
