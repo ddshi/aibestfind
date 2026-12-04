@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-04",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-04",
+    "titleZh": "AI资讯早报 | 2026-12-04",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-04",
+    "slug": "news-2026-12-04-morning",
+    "headlines": [
+      "1. Rethinking Governance for AI at Scale",
+      "2. Nvidia's Chip Smuggling Admission Raises Export-Control Questions",
+      "3. Encryption Alarm Bells: AI's Impact on Cryptography",
+      "4. Securing the Enterprise with AI Detection and Response",
+      "5. Building for Two Complementary Modes of AI Work",
+      "6. Raising the Stakes for Enterprise Networks with AI Modernization",
+      "7. Building the Next Cognitive Network",
+      "8. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "9. AI's Impacts on Medicine and Beyond",
+      "10. Renewables' Power Couple — and What It Means for AI's Energy Bill"
+    ]
+  },
+  {
+    "date": "2026-12-04",
     "slot": "evening",
     "slotLabel": "晚报",
     "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-04",
@@ -1258,27 +1279,6 @@
       "9. Eating Disorders Are on the Rise. GLP-1s Could Make Things Worse.",
       "10. Meta Quietly Launches an AI Fashion App Called Style Sketch",
       "Also Worth Watching"
-    ]
-  },
-  {
-    "date": "2026-10-30",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-30",
-    "titleZh": "AI资讯晚报 | 2026-10-30",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-10-30",
-    "slug": "news-2026-10-30-evening",
-    "headlines": [
-      "1. Mistral Releases Weights for Trillion-Parameter Model Targeting Cybersecurity",
-      "2. US Investigated Chinese Spy Plot Aimed at Nvidia CEO",
-      "3. We Urgently Need to Monitor AI Agents' Actions in Real Time",
-      "4. Wabi, the AI Agent That Builds Mini Apps, Valued at $1.25B",
-      "5. Microsoft Discloses Azure Revenue ($33.2B) and $10B in OpenAI Revenue",
-      "6. The 'Vulnpocalypse' Is Coming for the Internet's Aging Code, Warns Wiz's CTO",
-      "7. Anthropic Launches Tools to Show Companies What Their AI Spending Is Buying",
-      "8. Deepgram Acquires Pipecat-Maker Daily to Bolster Voice AI Infrastructure",
-      "9. Ex-Palantir Execs Launch Dream with $17M from a16z for Construction World Models",
-      "10. Google Expands AI Search Ads Globally as Core Ad Growth Slows"
     ]
   }
 ]
