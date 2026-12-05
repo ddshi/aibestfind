@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-05",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-05",
+    "titleZh": "AI资讯晚报 | 2026-12-05",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-05",
+    "slug": "news-2026-12-05-evening",
+    "headlines": [
+      "1. AI Is Hijacking the Drug Industry From the Inside",
+      "2. Nvidia Admits to Chip Smuggling as Export Controls Tighten",
+      "3. Rethinking Governance for AI at Scale",
+      "4. Building for Two Complementary Modes of AI Work",
+      "5. Building the Next Cognitive Network",
+      "6. Encryption Alarm Bells: AI's Threat to Secure Communications",
+      "7. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "8. Air-Breathing Engines Race for the Lowest Earth Orbits",
+      "9. Renewables Pair Up for Cheaper Power—and AI's Energy Bill",
+      "10. The Download: Air-Breathing Satellites and AI's Drug Industry Takeover"
+    ]
+  },
+  {
+    "date": "2026-12-05",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-05",
@@ -1255,29 +1276,6 @@
       "8. Nvidia Weighs Playing Cosigner for Nscale's AI Data Center in West Virginia",
       "9. Google's First Data Center Satellite Is Online and Writing Poetry",
       "10. DoorDash Says It's Only Received 'Several Hundred' Orders from AI Agents"
-    ]
-  },
-  {
-    "date": "2026-11-01",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-01",
-    "titleZh": "AI资讯晚报 | 2026-11-01",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-01",
-    "slug": "news-2026-11-01-evening",
-    "headlines": [
-      "OpenAI Reportedly Lowers Funding Target for New Round",
-      "Anthropic Expected to Receive High 'Junk' Rating from Credit Agencies Following IPO",
-      "Cracks Are Emerging in the AI Spending Boom",
-      "Intel's Stock Crashes, Knocking $12B from Government's Stake",
-      "Nvidia Weighs Playing the Cosigner for Nscale's AI Data Center in West Virginia",
-      "Can AI Data Centers Be Mass-Produced Like Cars? This Startup Aims to Find Out",
-      "Google's First Data Center Satellite Is Online and Writing Poetry",
-      "AWS Will Be a $1T Business, Jassy Says — But First, It Will Spend Big",
-      "DoorDash Said It's Only Received 'Several Hundred' Orders from AI Agents",
-      "Zest's New AI Agent Finds Restaurants and Books Reservations Over Text",
-      "Theranos Whistleblower Tyler Shultz Warns the AI Boom Is 'a Great Opportunity to Go Deceive People'",
-      "Ollie, a Privacy-Focused AI Assistant, Is Shutting Down"
     ]
   }
 ]
