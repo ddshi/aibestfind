@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-06",
+    "titleZh": "AI资讯早报 | 2026-12-06",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-06",
+    "slug": "news-2026-12-06-morning",
+    "headlines": [
+      "1. AI Is Hijacking the Drug Industry From the Inside",
+      "2. Rethinking Governance for AI at Scale",
+      "3. Building for Two Complementary Modes of AI Work",
+      "4. The Download: Nvidia's Chip Smuggling Admission",
+      "5. The Download: Encryption Alarm Bells",
+      "6. Building the Next Cognitive Network",
+      "7. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "8. The Download: Air-Breathing Satellites and AI's Drug Industry Takeover",
+      "9. Air-Breathing Engines Are in a Race for the Lowest Earth Orbits",
+      "10. How Renewables Can Work Together for Cheaper Power"
+    ]
+  },
+  {
     "date": "2026-12-05",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1255,27 +1276,6 @@
       "8. Judge Allows NAACP Lawsuit Over xAI Data Center Pollution to Proceed",
       "9. OpenAI Reportedly Lowers Funding Target for New Round",
       "10. Apple CEO: We Don't \"Want to Ship AI for AI's Sake\""
-    ]
-  },
-  {
-    "date": "2026-11-02",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-02",
-    "titleZh": "AI资讯晚报 | 2026-11-02",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-02",
-    "slug": "news-2026-11-02-evening",
-    "headlines": [
-      "1. Cracks Are Emerging in the AI Spending Boom",
-      "2. Intel's Stock Crashes, Knocking $12B from Government's Stake",
-      "3. OpenAI Reportedly Lowers Funding Target for New Round",
-      "4. Anthropic Expected to Receive High 'Junk' Rating from Credit Agencies After IPO",
-      "5. Judge Allows NAACP Lawsuit Over xAI Data Center Pollution to Move Forward",
-      "6. Apple CEO Says the Company Doesn't 'Want to Ship AI for AI's Sake'",
-      "7. Theranos Whistleblower Tyler Shultz Warns the AI Boom Is 'a Great Opportunity to Go Deceive People'",
-      "8. Nvidia Weighs Playing Cosigner for Nscale's AI Data Center in West Virginia",
-      "9. Google's First Data Center Satellite Is Online and Writing Poetry",
-      "10. DoorDash Says It's Only Received 'Several Hundred' Orders from AI Agents"
     ]
   }
 ]
