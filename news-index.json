@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-06",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-06",
+    "titleZh": "AI资讯晚报 | 2026-12-06",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-06",
+    "slug": "news-2026-12-06-evening",
+    "headlines": [
+      "1. How AI Is Hijacking the Drug Industry From the Inside",
+      "2. The Download: Air-Breathing Satellites and AI's Drug Industry Takeover",
+      "3. Rethinking Governance for AI at Scale",
+      "4. Building for Two Complementary Modes of AI Work",
+      "5. Air-Breathing Engines Are in a Race for the Lowest Earth Orbits",
+      "6. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "7. Building the Next Cognitive Network",
+      "8. The Download: Nvidia's Chip Smuggling Admission and the Noise Hurting Animals",
+      "9. How Renewables Can Work Together for Cheaper Power",
+      "10. The Download: A Renewables Power Couple and Encryption Alarm Bells"
+    ]
+  },
+  {
+    "date": "2026-12-06",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-06",
@@ -1255,27 +1276,6 @@
       "8. Apple Expands Its AI Platform Plays — Watch Features and Third-Party App Revenue",
       "9. OpenAI Merges ChatGPT's Chat and Work Tabs",
       "10. Google Brings Dreambeans to India to Scale AI Storytelling"
-    ]
-  },
-  {
-    "date": "2026-11-03",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-03",
-    "titleZh": "AI资讯早报 | 2026-11-03",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-03",
-    "slug": "news-2026-11-03-morning",
-    "headlines": [
-      "1. Anthropic Warns It's \"Very Close\" to Recursive Self-Improvement Capability",
-      "2. Elon Musk Throttles Grok Bot Limits Over \"Unsustainably High\" Costs",
-      "3. New York Times and Other Outlets Sue Brave Over Alleged Content Scraping",
-      "4. 42AI Emerges From Stealth With $62.5M and a \"Human Behavior\" World Model",
-      "5. The Agentic Web Is Here — and It's Reshaping the Internet's Architecture",
-      "6. OpenAI Merges ChatGPT's Chat and Work Tabs",
-      "7. Data Centers Become a Midterm Election Issue — Even in Brooklyn",
-      "8. Judge Allows NAACP Lawsuit Over xAI Data Center Pollution to Proceed",
-      "9. OpenAI Reportedly Lowers Funding Target for New Round",
-      "10. Apple CEO: We Don't \"Want to Ship AI for AI's Sake\""
     ]
   }
 ]
