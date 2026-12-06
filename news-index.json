@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-07",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-07",
+    "titleZh": "AI资讯早报 | 2026-12-07",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-07",
+    "slug": "news-2026-12-07-morning",
+    "headlines": [
+      "1. AI Is Hijacking the Drug Industry From the Inside",
+      "2. Rethinking Governance for AI at Scale",
+      "3. Building for Two Complementary Modes of AI Work",
+      "4. Nvidia's Chip Smuggling Admission Draws Scrutiny",
+      "5. Encryption Alarm Bells Ring Louder in the AI Era",
+      "6. What's Working, What's Changing, What's Next in 2027",
+      "7. Building the Next Cognitive Network",
+      "8. The Download: Air-Breathing Satellites and AI's Drug Industry Takeover",
+      "9. Air-Breathing Engines Race for the Lowest Earth Orbits",
+      "10. How Renewables Can Work Together for Cheaper Power"
+    ]
+  },
+  {
     "date": "2026-12-06",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1255,27 +1276,6 @@
       "8. Google Lets Schools Disable AI Tools — But Search Pays the Price",
       "9. 42AI Emerges From Stealth With $62.5M for Human-Behavior World Model",
       "10. Trajectory Raises $45M to Democratize Model Training"
-    ]
-  },
-  {
-    "date": "2026-11-03",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-03",
-    "titleZh": "AI资讯晚报 | 2026-11-03",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-03",
-    "slug": "news-2026-11-03-evening",
-    "headlines": [
-      "1. Anthropic Warns It's \"Very Close\" to Recursive Self-Improvement Capability",
-      "2. Trump's \"Super Intelligence\" Loyalty Test Draws a Queue of Tech Companies",
-      "3. The Agentic Web Arrives — and It Changes How the Internet Works",
-      "4. Elon Musk Throttles Grok Bot Limits Over \"Unsustainably High\" Costs",
-      "5. NYT and Other Publishers Sue Brave Over Alleged AI Content Scraping",
-      "6. 42AI Emerges From Stealth With $62.5M and a \"Human Behavior\" World Model",
-      "7. Trajectory Raises $45M to Democratize AI Model Training",
-      "8. Apple Expands Its AI Platform Plays — Watch Features and Third-Party App Revenue",
-      "9. OpenAI Merges ChatGPT's Chat and Work Tabs",
-      "10. Google Brings Dreambeans to India to Scale AI Storytelling"
     ]
   }
 ]
