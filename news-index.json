@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-07",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-07",
+    "titleZh": "AI资讯晚报 | 2026-12-07",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-07",
+    "slug": "news-2026-12-07-evening",
+    "headlines": [
+      "1. How AI Is Hijacking the Drug Industry From the Inside",
+      "2. Rethinking Governance for AI at Scale",
+      "3. Building for Two Complementary Modes of AI Work",
+      "4. Building the Next Cognitive Network",
+      "5. The Download: Nvidia's Chip Smuggling Admission and the Noise Hurting Animals",
+      "6. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "7. The Download: Air-Breathing Satellites and AI's Drug Industry Takeover",
+      "8. Air-Breathing Engines Are in a Race for the Lowest Earth Orbits",
+      "9. The Download: A Renewables Power Couple and Encryption Alarm Bells",
+      "10. How Renewables Can Work Together for Cheaper Power"
+    ]
+  },
+  {
+    "date": "2026-12-07",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-07",
@@ -1255,27 +1276,6 @@
       "8. \"Reverse Game Theory\" Proposed as a Leash for AI Agents",
       "9. Apple Restricts Dating Apps and AI Companions to Adults",
       "10. Google Lets Schools Disable AI Tools — But Not Without Losing Search"
-    ]
-  },
-  {
-    "date": "2026-11-04",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-04",
-    "titleZh": "AI资讯早报 | 2026-11-04",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-04",
-    "slug": "news-2026-11-04-morning",
-    "headlines": [
-      "1. Anthropic Warns It Is \"Very Close\" to Recursive Self-Improvement",
-      "2. Fal Doubles Valuation to $16B as Inference Demand Surges",
-      "3. Anthropic Still Grappling With the Economics of Compute",
-      "4. \"Reverse Game Theory\" Proposed to Keep AI Agents in Check",
-      "5. Trump's \"Super Intelligence\" Loyalty Test Draws Industry Line-Up",
-      "6. Apple Restricts Dating Apps and AI Companions to Users 18+",
-      "7. NYT and Other Outlets Sue Brave Over Alleged Content Scraping",
-      "8. Google Lets Schools Disable AI Tools — But Search Pays the Price",
-      "9. 42AI Emerges From Stealth With $62.5M for Human-Behavior World Model",
-      "10. Trajectory Raises $45M to Democratize Model Training"
     ]
   }
 ]
