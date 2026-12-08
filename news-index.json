@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-08",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-08",
+    "titleZh": "AI资讯早报 | 2026-12-08",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-08",
+    "slug": "news-2026-12-08-morning",
+    "headlines": [
+      "1. OpenAI's Chief Scientist Calls for a \"Stopping Point\" in AI Development",
+      "2. AI's Cryptography Scare Exposed a Communication Problem That Isn't Going Away",
+      "3. How AI Is Hijacking the Drug Industry From the Inside",
+      "4. Rethinking Governance for AI at Scale",
+      "5. Building for Two Complementary Modes of AI Work",
+      "6. The Download: OpenAI's Chief Scientist Has an AI Slowdown Plan",
+      "7. The Download: Air-Breathing Satellites and AI's Drug Industry Takeover",
+      "8. The Download: Renewables Power Couple and Encryption Alarm Bells",
+      "9. Air-Breathing Engines Are in a Race for the Lowest Earth Orbits",
+      "10. How Renewables Can Work Together for Cheaper Power"
+    ]
+  },
+  {
     "date": "2026-12-07",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1255,27 +1276,6 @@
       "8. Open Source AI Is Booming — Hugging Face Explains Who Profits",
       "9. Apple Restricts Dating Apps and AI Companions to Users 18 and Up",
       "10. I Tried Apple's Siri Recaps. They're Surprisingly Useful — and a Little Unsettling"
-    ]
-  },
-  {
-    "date": "2026-11-04",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-04",
-    "titleZh": "AI资讯晚报 | 2026-11-04",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-04",
-    "slug": "news-2026-11-04-evening",
-    "headlines": [
-      "1. Anthropic Warns It's \"Very Close\" to Recursive Self-Improvement",
-      "2. Anthropic Is Building a System to Prove AI Models' Identity",
-      "3. AI Inference Startup Fal Doubles Valuation to $16B",
-      "4. Anthropic Is Still Grappling With the Economics of Compute",
-      "5. Data Centers Turn to Old Jet Engines as Power Wait Times Grow",
-      "6. Ballistic Ventures Seeks $490M Amid AI Cybersecurity Boom",
-      "7. Palantir's Blowout Quarter Hides a Foreboding Signal",
-      "8. \"Reverse Game Theory\" Proposed as a Leash for AI Agents",
-      "9. Apple Restricts Dating Apps and AI Companions to Adults",
-      "10. Google Lets Schools Disable AI Tools — But Not Without Losing Search"
     ]
   }
 ]
