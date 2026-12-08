@@ -1,6 +1,26 @@
 [
   {
     "date": "2026-12-08",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-08",
+    "titleZh": "AI资讯晚报 | 2026-12-08",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-08",
+    "slug": "news-2026-12-08-evening",
+    "headlines": [
+      "1. OpenAI's Chief Scientist Calls for a \"Stopping Point\" in AI Development",
+      "2. AI's Cryptography Scare Exposed a Communication Problem That Isn't Going Away",
+      "3. How AI Is Hijacking the Drug Industry From the Inside",
+      "4. Rethinking Governance for AI at Scale",
+      "5. Building for Two Complementary Modes of AI Work",
+      "6. The Download: OpenAI's Slowdown Plan and the Week's AI Briefing",
+      "7. The Download: AI's Drug Industry Takeover and Air-Breathing Satellites",
+      "8. Why Nostalgia and Retro Tech Went Mainstream This Year",
+      "9. Air-Breathing Engines Are in a Race for the Lowest Earth Orbits"
+    ]
+  },
+  {
+    "date": "2026-12-08",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-08",
@@ -1255,27 +1275,6 @@
       "8. Meta Acquires AI Coding Startup Conductor",
       "9. Almost No One Uses AI Agents to Book Their Uber, Company Says",
       "10. Anthropic Is Working on a System to Prove AI Models' Identity"
-    ]
-  },
-  {
-    "date": "2026-11-05",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-05",
-    "titleZh": "AI资讯早报 | 2026-11-05",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-05",
-    "slug": "news-2026-11-05-morning",
-    "headlines": [
-      "1. Google Faces Backlash for Tying School Search Access to AI Adoption",
-      "2. DuckDuckGo Pitches Itself to Schools Amid Google AI Backlash",
-      "3. Texas Was the Epicenter of the AI Data Center Buildout. That May Be Over.",
-      "4. AI Inference Startup Fal Doubles Valuation to $16B as Demand Surges",
-      "5. Anthropic Is Building a System to Prove AI Models' Identity",
-      "6. Data Centers Are Turning to Old Jet Engines as the Wait for Power Grows",
-      "7. Anthropic Is Still Grappling With the Economics of Compute",
-      "8. Open Source AI Is Booming — Hugging Face Explains Who Profits",
-      "9. Apple Restricts Dating Apps and AI Companions to Users 18 and Up",
-      "10. I Tried Apple's Siri Recaps. They're Surprisingly Useful — and a Little Unsettling"
     ]
   }
 ]
