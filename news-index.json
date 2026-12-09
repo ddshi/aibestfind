@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-09",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-09",
+    "titleZh": "AI资讯晚报 | 2026-12-09",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-09",
+    "slug": "news-2026-12-09-evening",
+    "headlines": [
+      "1. OpenAI's Chief Scientist Calls for a \"Stopping Point\" in AI Development",
+      "2. Pokémon Go Creator Builds an AI Model That Mirrors the Real World",
+      "3. AI Is \"Hijacking\" the Drug Industry from the Inside",
+      "4. AI's Cryptography Scare Exposed a Communication Problem That Isn't Going Away",
+      "5. Reverse Game Theory: A New Framework for AI Decision-Making",
+      "6. Why Nostalgia and Retro Tech Went Mainstream This Year",
+      "7. Energy Systems for the Future: The Grid Meets AI",
+      "8. The Download: Air-Breathing Satellites and AI's Drug Industry Takeover",
+      "9. The Download: AI Maps the World, and Reverse Game Theory",
+      "10. The Download: The Retro Tech Revival and AI's Communication Problem"
+    ]
+  },
+  {
+    "date": "2026-12-09",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-09",
@@ -1253,27 +1274,6 @@
       "8. Claude Adds Personal Finance Analysis Tool",
       "9. Axiom Math Wants to Keep AI Slop Out of Mathematics",
       "10. Agility Becomes First Pure Humanoid Robot Company on the Stock Market"
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-06",
-    "titleZh": "AI资讯早报 | 2026-11-06",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-06",
-    "slug": "news-2026-11-06-morning",
-    "headlines": [
-      "1. OpenAI President Greg Brockman Says Company Could Be IPO Ready in 2027",
-      "2. Meta Warns That Election Backlash Against Data Centers Could Make AI Expansion Harder",
-      "3. OpenAI Released a New Cybersecurity Model. Is That Enough?",
-      "4. Meta Says US Users Can Now Video Chat With Their Muse AI Avatar",
-      "5. Dropbox Acquires Tigris Data for $350M to Bolster Its AI Infrastructure",
-      "6. Agility Is the First Pure Humanoid Robot Company on the Stock Market",
-      "7. Claude Can Now Analyze Your Spending With Its New Personal Finance Tool",
-      "8. Apple Is Reportedly Cutting Budgets for Its Internal AI Usage",
-      "9. Meta Acquires AI Coding Startup Conductor",
-      "10. The Download: Texas's Fragile AI Boom and Energy Policy Shifts"
     ]
   }
 ]
