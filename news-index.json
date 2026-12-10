@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-10",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-10",
+    "titleZh": "AI资讯早报 | 2026-12-10",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-10",
+    "slug": "news-2026-12-10-morning",
+    "headlines": [
+      "1. OpenAI's Chief Scientist Calls for a \"Stopping Point\" on AI Development",
+      "2. Landmark \"AI Doom by 2030\" Report Gets Its First Reality Check",
+      "3. Pokémon Go Creator Builds AI Model That Mirrors the Real World",
+      "4. AI's Cryptography Scare Exposed a Communication Problem That Isn't Going Away",
+      "5. Fraud Prevention Emerges as an AI Growth Catalyst",
+      "6. The Download: AI Maps the World, and Reverse Game Theory",
+      "7. Energy Systems for the Future: AI's Role in Grid Optimization",
+      "8. The Download: Retro Tech Revival and AI's Communication Problem",
+      "9. Why Nostalgia and Retro Tech Went Mainstream This Year",
+      "10. The Download: OpenAI's Chief Scientist Has an AI Slowdown Plan"
+    ]
+  },
+  {
     "date": "2026-12-09",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1253,27 +1274,6 @@
       "8. Underdog Shows Off a 32MB Speech Model in New Demo",
       "9. After Blocking Muse, Amazon Now Lets Users Text Alexa to Help Them Shop",
       "10. Airbnb Says It's Launching an AI Travel Agent in the First Half of 2027"
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-06",
-    "titleZh": "AI资讯晚报 | 2026-11-06",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-06",
-    "slug": "news-2026-11-06-evening",
-    "headlines": [
-      "1. Palo Alto Networks in Talks to Acquire AI Agent Security Startup Clutch for $500M",
-      "2. OpenAI President Greg Brockman Says Company Could Be IPO Ready in 2027",
-      "3. Meta Warns Election Backlash Against Data Centers Could Hinder AI Expansion",
-      "4. Dropbox Acquires Tigris Data for $350M to Bolster AI Infrastructure",
-      "5. OpenAI Releases a New Cybersecurity Model — But Is It Enough?",
-      "6. Meta Opens Muse AI Avatar Video Chat to US Users",
-      "7. Airbnb to Launch AI Travel Agent in First Half of 2027",
-      "8. Claude Adds Personal Finance Analysis Tool",
-      "9. Axiom Math Wants to Keep AI Slop Out of Mathematics",
-      "10. Agility Becomes First Pure Humanoid Robot Company on the Stock Market"
     ]
   }
 ]
