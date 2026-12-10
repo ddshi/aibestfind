@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-11",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-11",
+    "titleZh": "AI资讯晚报 | 2026-12-11",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-11",
+    "slug": "news-2026-12-11-evening",
+    "headlines": [
+      "1. A Landmark AI Doomsday Report Predicted Catastrophe by 2030. We Checked If It's on Track",
+      "2. Pokémon Go Creator Builds AI Model That Mirrors the Real World",
+      "3. AI's Cryptography Scare Exposed a Communication Problem That Isn't Going Away",
+      "4. The EV Transition Is Coming. What Happens to Gas Stations?",
+      "5. The Download: AI Doomsday Forecast and the End of Gas Stations",
+      "6. The Download: AI Maps the World, and Reverse Game Theory",
+      "7. Fraud Prevention as a Catalyst for Growth",
+      "8. Why Nostalgia and Retro Tech Went Mainstream This Year",
+      "9. The Download: Retro Tech Revival and AI's Communication Problem",
+      "10. Energy Systems for the Future"
+    ]
+  },
+  {
     "date": "2026-12-10",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1253,27 +1274,6 @@
       "9. I Watched a Humanoid Robot Clean My Apartment — It Felt Like a Taste of the Future",
       "10. Airbnb Says It's Launching an AI Travel Agent in the First Half of 2027",
       "Quick Hits"
-    ]
-  },
-  {
-    "date": "2026-11-07",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-07",
-    "titleZh": "AI资讯早报 | 2026-11-07",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-07",
-    "slug": "news-2026-11-07-morning",
-    "headlines": [
-      "1. Ramp Data Shows AI Spending Stalling Just as Anthropic Nears Its IPO",
-      "2. Hundreds of Artex AI Hacking Tools Found Publicly Exposed to the Web",
-      "3. Meta Warns Election Backlash Against Data Centers Could Make AI Expansion Harder",
-      "4. Palo Alto Networks in Talks to Buy AI Agent Security Startup Clutch for $500M",
-      "5. Meta Introduces Spaces, a New Way to Collaborate With Your Muse Agent",
-      "6. OpenAI President Greg Brockman Says Company Could Be IPO Ready in 2027",
-      "7. I Watched a Humanoid Robot Clean My Apartment. It Felt Like a Taste of the Future.",
-      "8. Underdog Shows Off a 32MB Speech Model in New Demo",
-      "9. After Blocking Muse, Amazon Now Lets Users Text Alexa to Help Them Shop",
-      "10. Airbnb Says It's Launching an AI Travel Agent in the First Half of 2027"
     ]
   }
 ]
