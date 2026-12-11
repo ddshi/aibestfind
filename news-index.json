@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-12",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-12",
+    "titleZh": "AI资讯晚报 | 2026-12-12",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-12",
+    "slug": "news-2026-12-12-evening",
+    "headlines": [
+      "1. A Landmark \"AI Doomsday\" Report Forecast Catastrophe by 2030. We Checked Whether It's on Track",
+      "2. AI Is Infiltrating IVF—and We Don't Know If It's Actually Helping",
+      "3. Nvidia's Anti-Smuggling Plan Takes Center Stage",
+      "4. Pokémon Go's Creator Has Built an AI Model That Mirrors the Real World",
+      "5. Four Not-Quite-Breakthroughs That Will Shape 2027",
+      "6. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "7. The Download: AI Maps the World, and Reverse Game Theory",
+      "8. Fraud Prevention as a Catalyst for Growth",
+      "9. The Download: An AI Doomsday Forecast and the End of Gas Stations",
+      "10. The EV Transition Is Coming. What Happens to Gas Stations?"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1250,28 +1271,6 @@
       "8. Meta Launches Spaces to Collaborate With Its Muse Agent",
       "9. Amazon Lets Users Text Alexa to Shop — After Blocking Muse",
       "10. Underdog Demos a 32MB Speech Model",
-      "Also Worth Watching"
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-08",
-    "titleZh": "AI资讯晚报 | 2026-11-08",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-08",
-    "slug": "news-2026-11-08-evening",
-    "headlines": [
-      "1. OpenAI Raises Another $11 Billion at a $1.25 Trillion Valuation",
-      "2. Ramp Data Shows AI Spending Stalling Just as Anthropic Nears Its IPO",
-      "3. After the Midterms, Is the AI Industry in for a Rough Two Years?",
-      "4. Hundreds of Artex AI Hacking Tools Found Publicly Exposed to the Web",
-      "5. Meta Introduces Spaces, a New Way to Collaborate With Your Muse Agent",
-      "6. Palo Alto Networks in Talks to Buy AI Agent Security Startup Clutch for $500M",
-      "7. Crusoe Sells Troubled Wyoming Data Center Project to Google",
-      "8. Underdog Shows Off a 32MB Speech Model in New Demo",
-      "9. I Watched a Humanoid Robot Clean My Apartment. It Felt Like a Taste of the Future.",
-      "10. Airbnb Says It's Launching an AI Travel Agent in the First Half of 2027",
       "Also Worth Watching"
     ]
   }
