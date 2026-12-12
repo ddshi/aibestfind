@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-12",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-12",
+    "titleZh": "AI资讯早报 | 2026-12-12",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-12",
+    "slug": "news-2026-12-12-morning",
+    "headlines": [
+      "1. AI Is Infiltrating IVF — and We Don't Know If It Helps",
+      "2. A Landmark AI Doom Forecast, Checked Against Reality",
+      "3. Nvidia's Anti-Smuggling Plan Takes Shape",
+      "4. Four Not-Quite-Breakthroughs That Will Shape 2027",
+      "5. The Case for \"Dim Software Factories\"",
+      "6. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "7. Fraud Prevention as a Growth Catalyst",
+      "8. AI Maps the World — and Reverse Game Theory",
+      "9. The EV Transition and the Fate of Gas Stations",
+      "10. The Download: AI's IVF Gamble and Nvidia's Anti-Smuggling Plan"
+    ]
+  },
+  {
+    "date": "2026-12-12",
     "slot": "evening",
     "slotLabel": "晚报",
     "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-12",
@@ -1250,28 +1271,6 @@
       "8. Midterms Reshape Washington's Stance on Big Tech and AI",
       "9. The Climate Case for AI Has Not Been Made",
       "10. Automattic Launches Platform to Deploy Vibe-Coded Apps"
-    ]
-  },
-  {
-    "date": "2026-11-09",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-09",
-    "titleZh": "AI资讯晚报 | 2026-11-09",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-09",
-    "slug": "news-2026-11-09-evening",
-    "headlines": [
-      "1. OpenAI Reportedly Raises $11B More at a $1.25 Trillion Valuation",
-      "2. Midterm Elections Throw a Wrench Into AI's Data Center Ambitions",
-      "3. US Intelligence Memo: Megaspeed Exec Recruited to Spy on Nvidia CEO",
-      "4. Ramp Data Shows AI Spending Stalling — Right as Anthropic Nears Its IPO",
-      "5. Google Buys Troubled Wyoming Data Center Project From Crusoe",
-      "6. Hundreds of Artex AI Hacking Tools Found Exposed on the Public Web",
-      "7. OpenAI Releases a New Cybersecurity Model — But Is It Enough?",
-      "8. Meta Launches Spaces to Collaborate With Its Muse Agent",
-      "9. Amazon Lets Users Text Alexa to Shop — After Blocking Muse",
-      "10. Underdog Demos a 32MB Speech Model",
-      "Also Worth Watching"
     ]
   }
 ]
