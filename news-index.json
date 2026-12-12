@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-13",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-13",
+    "titleZh": "AI资讯晚报 | 2026-12-13",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-13",
+    "slug": "news-2026-12-13-evening",
+    "headlines": [
+      "1. A landmark report forecast AI doom by 2030. We checked if it's on track",
+      "2. AI is infiltrating IVF. We don't know if it's actually helping",
+      "3. The Download: AI's IVF gamble and Nvidia's anti-smuggling plan",
+      "4. Four not-quite-breakthroughs that will shape 2027",
+      "5. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "6. Why dim software factories are the way forward",
+      "7. The Download: AI maps the world, and reverse game theory",
+      "8. The Download: An AI doomsday forecast and the end of gas stations",
+      "9. Fraud prevention as a catalyst for growth",
+      "10. The EV transition is coming. What happens to gas stations?"
+    ]
+  },
+  {
     "date": "2026-12-12",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1250,27 +1271,6 @@
       "10. Meta Releases Muse Ember, a Lightweight Model for Agent Execution",
       "11. Otter AI Now Follows Conversations Across 30+ Languages",
       "Quick Hits"
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-10",
-    "titleZh": "AI资讯早报 | 2026-11-10",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-10",
-    "slug": "news-2026-11-10-morning",
-    "headlines": [
-      "1. Nvidia's Jensen Huang Scandal Escalates: Investigation, Lawsuits, and a Leadership Question",
-      "2. Intelligence Memo: Megaspeed Exec Recruited to Spy on Huang",
-      "3. Huang Pulls Out of ElevenLabs Summit as Fallout Spreads",
-      "4. Anthropic Releases New Mythos and Fable Models Amid RSI Concerns",
-      "5. Anthropic Buys $3.4B in Natural Gas Turbines, Joining AI's Power Frenzy",
-      "6. The Data Center Backlash Is Really About Electricity",
-      "7. Meta Releases Muse Ember, a Lightweight Model for Agent Execution",
-      "8. Midterms Reshape Washington's Stance on Big Tech and AI",
-      "9. The Climate Case for AI Has Not Been Made",
-      "10. Automattic Launches Platform to Deploy Vibe-Coded Apps"
     ]
   }
 ]
