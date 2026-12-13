@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-13",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-13",
+    "titleZh": "AI资讯早报 | 2026-12-13",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-13",
+    "slug": "news-2026-12-13-morning",
+    "headlines": [
+      "1. A Landmark AI Doomsday Forecast Gets Audited — and the Results Are Uncomfortable",
+      "2. AI Is Infiltrating IVF — and We Don't Know If It's Actually Helping",
+      "3. Nvidia's Anti-Smuggling Plan Signals a New Era of Chip Geopolitics",
+      "4. Four Not-Quite-Breakthroughs That Will Shape 2027",
+      "5. Why \"Dim Software Factories\" Are the Way Forward",
+      "6. Fraud Prevention Emerges as an AI Growth Catalyst",
+      "7. Roundtables: What's Working, What's Changing, and What's Next in 2027",
+      "8. AI Maps the World — and Reverse Game Theory Enters the Conversation",
+      "9. The EV Transition Is Coming — What Happens to Gas Stations?",
+      "10. The Download: An AI Doomsday Forecast and the End of Gas Stations"
+    ]
+  },
+  {
+    "date": "2026-12-13",
     "slot": "evening",
     "slotLabel": "晚报",
     "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-13",
@@ -1248,29 +1269,6 @@
       "9. Meta's AI Agent Muse Lands on Apple Watch and Wear OS",
       "10. Cyberattacks Threaten to Make Open Source AI a Little Less Open, Hugging Face Exec Warns",
       "Also Worth Noting"
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-10",
-    "titleZh": "AI资讯晚报 | 2026-11-10",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-10",
-    "slug": "news-2026-11-10-evening",
-    "headlines": [
-      "1. Nvidia Opens Investigation Into CEO Jensen Huang's Relationship With Alleged Chinese Spy",
-      "2. Huang's China Ambitions Under Scrutiny as Fallout Spreads",
-      "3. Huang Pulls Out of ElevenLabs Summit Amid Controversy",
-      "4. The Race Is On to Sue Nvidia",
-      "5. Short Seller Flagged Huang's Ties Six Months Before the Scandal",
-      "6. Is Jensen Huang's Job on the Line? Yale's Jeffrey Sonnenfeld Puts It at 'About 50-50'",
-      "7. Anthropic Reportedly Plans to Move Forward With IPO",
-      "8. Anthropic Releases New Mythos and Fable Models Amid RSI Concerns",
-      "9. Anthropic Buys $3.4B in Natural Gas Turbines, Joining AI's Energy Frenzy",
-      "10. Meta Releases Muse Ember, a Lightweight Model for Agent Execution",
-      "11. Otter AI Now Follows Conversations Across 30+ Languages",
-      "Quick Hits"
     ]
   }
 ]
