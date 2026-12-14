@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-14",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-14",
+    "titleZh": "AI资讯早报 | 2026-12-14",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-14",
+    "slug": "news-2026-12-14-morning",
+    "headlines": [
+      "1. AI Is Infiltrating IVF — and We Don't Know If It's Actually Helping",
+      "2. A Landmark Report Forecast AI Doom by 2030. We Checked If It's on Track",
+      "3. Four Not-Quite-Breakthroughs That Will Shape 2027",
+      "4. Nvidia's Anti-Smuggling Plan Takes Center Stage",
+      "5. Why \"Dim Software Factories\" Are the Way Forward",
+      "6. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "7. AI Maps the World — and Reverse Game Theory",
+      "8. The EV Transition Is Coming. What Happens to Gas Stations?",
+      "9. Fraud Prevention as a Catalyst for Growth",
+      "10. The Download: An AI Doomsday Forecast and the End of Gas Stations"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1247,28 +1268,6 @@
       "8. Anthropic Launches Claude Meetings to Turn Discussions Into Plans and Tasks",
       "9. Google Expands AI Hardware Portfolio With Two New Specialized Chips",
       "10. Oura Acquires AI-Native Primary Care Startup Counsel Health for $625M"
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-11",
-    "titleZh": "AI资讯早报 | 2026-11-11",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-11",
-    "slug": "news-2026-11-11-morning",
-    "headlines": [
-      "1. Anthropic Sets IPO Price Range of $70–$78 Per Share, Implying a $1.404 Trillion Valuation",
-      "2. All Seven Anthropic Founders to Cash Out Roughly $250M Each in IPO",
-      "3. Anthropic Launches Claude Meetings to Turn Workplace Discussions into Plans and Tasks",
-      "4. Google Broadens AI Hardware Portfolio With Two New Specialized Chips",
-      "5. Adobe Brings AI Agents and New Creative Tools to Photoshop, Premiere, and Firefly — and Launches an MCP",
-      "6. OpenAI Rolls Out Business Profiles, Making ChatGPT a Little More Like Google",
-      "7. Nvidia CEO Jensen Huang's Alleged Affair With a Suspected Chinese Spy: A Timeline",
-      "8. Oura to Acquire AI-Native Primary Care Startup Counsel Health for $625M",
-      "9. Meta's AI Agent Muse Lands on Apple Watch and Wear OS",
-      "10. Cyberattacks Threaten to Make Open Source AI a Little Less Open, Hugging Face Exec Warns",
-      "Also Worth Noting"
     ]
   }
 ]
