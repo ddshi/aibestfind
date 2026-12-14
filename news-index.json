@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-15",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-15",
+    "titleZh": "AI资讯晚报 | 2026-12-15",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-15",
+    "slug": "news-2026-12-15-evening",
+    "headlines": [
+      "1. Doctors Are Getting Paid $500 an Hour to Create AI Clones of Themselves",
+      "2. A Landmark Report Forecast AI Doom by 2030. We Checked If It's on Track",
+      "3. AI Is Infiltrating IVF. We Don't Know If It's Actually Helping.",
+      "4. Four Not-Quite-Breakthroughs That Will Shape 2027",
+      "5. Why Dim Software Factories Are the Way Forward",
+      "6. Nvidia's Anti-Smuggling Plan and the Geopolitical Chip War",
+      "7. Roundtables: What's Working, What's Changing, What's Next in 2027",
+      "8. The Download: AI Clones of Doctors and Not-Quite-Breakthroughs"
+    ]
+  },
+  {
     "date": "2026-12-14",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1247,27 +1266,6 @@
       "13. Anthropic Launches Claude Meetings to Turn Workplace Discussions into Plans and Tasks",
       "14. Oura to Acquire AI-Native Primary Care Startup Counsel Health for $625M",
       "15. Plurai Wants to Help AI Agents Work Better Using the Same Approach That Helped Get Self-Driving Cars to Roads"
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-11",
-    "titleZh": "AI资讯晚报 | 2026-11-11",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-11",
-    "slug": "news-2026-11-11-evening",
-    "headlines": [
-      "1. Anthropic Sets IPO Price Range, Targeting a $1.4 Trillion Valuation",
-      "2. Nvidia's Governance Crisis Draws Scrutiny From Corporate Experts",
-      "3. Nvidia CEO Jensen Huang's Alleged Affair With Chinese Spy: A Timeline",
-      "4. New York's AI Safety Law Takes Effect, Bringing New Oversight for OpenAI and Anthropic",
-      "5. All Seven Anthropic Founders to Cash Out ~$250M Each in IPO",
-      "6. OpenAI Acquires Odessia, a Travel Startup Founded by Sonder's Founder",
-      "7. OpenAI Rolls Out Business Profiles, Making ChatGPT More Like Google",
-      "8. Anthropic Launches Claude Meetings to Turn Discussions Into Plans and Tasks",
-      "9. Google Expands AI Hardware Portfolio With Two New Specialized Chips",
-      "10. Oura Acquires AI-Native Primary Care Startup Counsel Health for $625M"
     ]
   }
 ]
