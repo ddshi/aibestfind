@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-17",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-17",
+    "titleZh": "AI资讯早报 | 2026-12-17",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-17",
+    "slug": "news-2026-12-17-morning",
+    "headlines": [
+      "1. Bots Have Officially Taken Over the Internet, Data Confirms",
+      "2. Doctors Are Getting Paid $500 an Hour to Create AI Clones of Themselves",
+      "3. We Might Be Easier to Clone Than We Think",
+      "4. AI Taught Robots to Think. Now They Need to Learn to Move.",
+      "5. MIT Technology Review Launches \"AI @ Work\"",
+      "6. Modernizing Enterprise Infrastructure for AI",
+      "7. Making Data Security an Advantage in the AI Era",
+      "8. The Download: The Internet's Bot Takeover and AI @ Work",
+      "9. The Download: Teaching Robots to Move and the AI Clone Economy",
+      "10. The Download: AI Clones of Doctors and Not-Quite-Breakthroughs"
+    ]
+  },
+  {
     "date": "2026-12-16",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1233,27 +1254,6 @@
       "Trump Floats Apple Chairman Tim Cook as Jensen Huang's Successor",
       "Phota Labs Uses AI to Turn Everyday Photos into Professional-Looking Shots",
       "Nine Korean Startups Vie for a Spot in Disrupt 2027's Startup Battlefield 200 Competition"
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-13",
-    "titleZh": "AI资讯早报 | 2026-11-13",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-13",
-    "slug": "news-2026-11-13-morning",
-    "headlines": [
-      "1. Jensen Huang Out at Nvidia as Board Moves to Oust CEO",
-      "2. Nvidia Privately Confirmed It Can Track Chips to Fight Smuggling",
-      "3. Google Search Upgrade Targets Complex, Multi-Step Questions",
-      "4. Huang's Exit Puts Nvidia's Open-Source Support in Question",
-      "5. Hugging Face CEO Vows to Keep Fighting for Open-Source AI",
-      "6. United Airlines Blocks AI Agents From Booking Flights",
-      "7. Fireworks AI Breach Exposed Notion Customers' Chat Transcripts",
-      "8. SoftBank's Billion-Dollar Loss May Cap AI's Natural Gas Ambitions",
-      "9. Norwest Launches $4B Fund to Push Deeper Into AI",
-      "10. Trump Floats Tim Cook as Huang's Successor"
     ]
   }
 ]
