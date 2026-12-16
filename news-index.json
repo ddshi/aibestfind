@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-16",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-16",
+    "titleZh": "AI资讯晚报 | 2026-12-16",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-16",
+    "slug": "news-2026-12-16-evening",
+    "headlines": [
+      "1. Doctors Are Getting Paid $500 an Hour to Create AI Clones of Themselves",
+      "2. AI Taught Robots to Think. Now They Need to Learn to Move.",
+      "3. We Might Be Easier to Clone Than We Think",
+      "4. AI Is Infiltrating IVF. We Don't Know If It's Actually Helping.",
+      "5. Four Not-Quite-Breakthroughs That Will Shape 2027",
+      "6. Nvidia's Anti-Smuggling Plan and the Geopolitical Chip Wars",
+      "7. Why 'Dim Software Factories' Are the Way Forward",
+      "8. Introducing AI @ Work: MIT Technology Review's New Enterprise AI Initiative",
+      "9. The Download: Teaching Robots to Move and the AI Clone Economy",
+      "10. The Download: AI Clones of Doctors and Not-Quite-Breakthroughs"
+    ]
+  },
+  {
+    "date": "2026-12-16",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-16",
@@ -1233,34 +1254,6 @@
       "8. SoftBank's Billion-Dollar Loss May Cap AI's Natural Gas Ambitions",
       "9. Norwest Launches $4B Fund to Push Deeper Into AI",
       "10. Trump Floats Tim Cook as Huang's Successor"
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-12",
-    "titleZh": "AI资讯晚报 | 2026-11-12",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-12",
-    "slug": "news-2026-11-12-evening",
-    "headlines": [
-      "1. Nvidia's Stock Drops as Board Reportedly Preps to Oust CEO Jensen Huang",
-      "2. The Unfolding Jensen Huang Scandal: A Timeline",
-      "3. Congress to Call Jensen Huang In to Answer for Alleged Chinese Spy Affair",
-      "4. Jensen Huang Accused of Having Another Affair — With an Nvidia Exec",
-      "5. Who Could Replace Jensen Huang? A Highly Unscientific List of Possible Successors",
-      "6. Nvidia's Crisis Has Corporate Governance Experts Reaching for the Popcorn",
-      "7. OpenAI's Quarterly Revenue Reportedly Crosses $10B for the First Time",
-      "8. All 7 Anthropic Founders Will Each Cash Out About $250M in IPO",
-      "9. With $720M Round, Britain's Fractile Gets a Leg Up in the Race for AI Chips",
-      "10. CoreWeave Turns to Customer Prepayments, Shorter Contracts to Fund AI Growth",
-      "11. Meta Is Losing Its Longtime Head of Infrastructure",
-      "12. OpenAI, Anthropic Face New Oversight as New York's AI Safety Law Takes Effect",
-      "13. OpenAI Acquires Odessia, Travel Startup Created by Sonder Founder",
-      "14. Databricks' New AI Agent Tells CEO Ali Ghodsi the Unvarnished Truth",
-      "15. Plurai Wants to Help AI Agents Work Better Using the Same Approach That Helped Get Self-Driving Cars to Roads",
-      "16. Why the Data Center You Dread Might Never Even Be Built",
-      "17. How Backlash and Red Tape Continue to Slow Data Centers Post-Blue Wave"
     ]
   }
 ]
