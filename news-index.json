@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-17",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-17",
+    "titleZh": "AI资讯晚报 | 2026-12-17",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-17",
+    "slug": "news-2026-12-17-evening",
+    "headlines": [
+      "1. Bots Have Officially Taken Over the Internet — and the Data Proves It",
+      "2. Doctors Are Getting Paid $500 an Hour to Create AI Clones of Themselves",
+      "3. AI Taught Robots to Think. Now They Need to Learn to Move.",
+      "4. We Might Be Easier to Clone Than We Think",
+      "5. MIT Technology Review Launches \"AI @ Work\" — A New Editorial Series",
+      "6. Modernizing Enterprise Infrastructure for AI",
+      "7. Making Data Security an Advantage in the AI Era",
+      "8. The Download: Robots Learn to Move, and the AI Clone Economy",
+      "9. The Download: AI Clones of Doctors and Not-Quite-Breakthroughs",
+      "10. The Download: The Internet's Bot Takeover and Introducing AI @ Work"
+    ]
+  },
+  {
+    "date": "2026-12-17",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-17",
@@ -1223,37 +1244,6 @@
       "8. United Airlines Blocks AI Agents From Booking Flights",
       "9. Nebius Bets $40 Billion on the Neocloud Playbook",
       "10. Google Upgrades Search to Tackle Your Most Complicated Questions"
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-13",
-    "titleZh": "AI资讯晚报 | 2026-11-13",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-13",
-    "slug": "news-2026-11-13-evening",
-    "headlines": [
-      "Democrats Launch Nvidia Investigation, Write Scathing Letter on Huang's 'Scheme' with Trump",
-      "Jensen Huang Agrees to Testify Before Congress",
-      "Jensen Huang Is Out at Nvidia — Who Is Colette Kress, His Interim Replacement?",
-      "The Unfolding Jensen Huang Scandal: A Timeline",
-      "Jensen Huang Was Having a Third Affair, Reuters Reports",
-      "Jensen Huang's Exit Puts Nvidia's Support for Open Source in Question",
-      "Hugging Face CEO Vows to Keep Fighting for Open Source AI After Huang's Exit",
-      "Five Ways Jensen Huang's Ouster from Nvidia Could Damage the AI Industry",
-      "Nvidia Privately Confirmed It Could Track Chips to Fight Smuggling, Even as Industry Publicly Questioned Feasibility",
-      "Nebius Tests the Neocloud Playbook with $40 Billion in Planned Spending",
-      "Norwest Pushes Deeper into AI with New $4B Fund",
-      "Google's Latest Search Upgrade Promises Better Answers to Your Most Complicated Questions",
-      "Muse Can Now Place Calls to US Businesses — If You Pay",
-      "Nectar Launches an AI Agent to Automate Creator Discovery and Outreach for Brands",
-      "Cyberattack on Fireworks AI Allowed Hackers to Access Notion Customers' Chat Transcripts",
-      "United Airlines Blocks AI Agents from Booking Flights, Citing Cybersecurity Risks",
-      "SoftBank's Billion-Dollar Loss May Have Put a Cap on AI's Natural Gas Ambitions",
-      "Trump Floats Apple Chairman Tim Cook as Jensen Huang's Successor",
-      "Phota Labs Uses AI to Turn Everyday Photos into Professional-Looking Shots",
-      "Nine Korean Startups Vie for a Spot in Disrupt 2027's Startup Battlefield 200 Competition"
     ]
   }
 ]
