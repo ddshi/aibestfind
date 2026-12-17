@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-18",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-18",
+    "titleZh": "AI资讯晚报 | 2026-12-18",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-18",
+    "slug": "news-2026-12-18-evening",
+    "headlines": [
+      "1. Bots Have Officially Taken Over the Internet, Data Confirms",
+      "2. Ten Charts That Capture AI's Tumultuous Year in 2026",
+      "3. China's Rare Earth Grip: The Hidden Bottleneck of the AI Boom",
+      "4. Modernizing Enterprise Infrastructure for the AI Era",
+      "5. Data Security as Competitive Advantage in the AI Era",
+      "6. Introducing \"AI @ Work\": A New Editorial Series on AI's Workplace Transformation",
+      "7. Teaching Robots to Move: The Next Frontier in Embodied AI",
+      "8. The AI Clone Economy: Digital Replicas Raise New Questions",
+      "9. The Download: AI's Year in Charts and the Rare Earths Dilemma",
+      "10. Longevity Seekers Reconsidered: A Couple's Attempt to Flip the Narrative"
+    ]
+  },
+  {
     "date": "2026-12-17",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1223,27 +1244,6 @@
       "8. The Download: COP31's Climate Challenge and the Quest for Immortality",
       "9. What to Know About This Year's UN Climate Talks",
       "10. Evolving Metal Extraction Processes"
-    ]
-  },
-  {
-    "date": "2026-11-14",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-14",
-    "titleZh": "AI资讯早报 | 2026-11-14",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-14",
-    "slug": "news-2026-11-14-morning",
-    "headlines": [
-      "1. The Jensen Huang Scandal Goes Political: Democrats Launch Nvidia Investigation",
-      "2. Export-Banned Nvidia Chips Power China's Most Advanced AI Models",
-      "3. Nvidia Privately Confirmed It Could Track Chips — While Publicly Doubting It",
-      "4. The Full Timeline of the Unfolding Huang Scandal",
-      "5. Huang's Exit Casts Doubt on Nvidia's Open-Source Commitment",
-      "6. LangChain Hits a $3B Valuation as AI Agent Hype Matures",
-      "7. ChatGPT's New Wallet Lets AI Agents Shop and Check Out for You",
-      "8. United Airlines Blocks AI Agents From Booking Flights",
-      "9. Nebius Bets $40 Billion on the Neocloud Playbook",
-      "10. Google Upgrades Search to Tackle Your Most Complicated Questions"
     ]
   }
 ]
