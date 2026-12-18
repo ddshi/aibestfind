@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-19",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-19",
+    "titleZh": "AI资讯晚报 | 2026-12-19",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-19",
+    "slug": "news-2026-12-19-evening",
+    "headlines": [
+      "1. Bots Have Taken Over the Internet—and the Data Confirms It",
+      "2. The Shocking Methane Math of the Data Center Boom",
+      "3. These 10 Charts Show What Changed in AI in 2026",
+      "4. Why the World Is So Worried About China's Control of Rare Earths",
+      "5. Modernizing Enterprise Infrastructure for AI",
+      "6. The Download: AI's Year in 10 Charts and China's Grip on Rare Earths",
+      "7. The Download: The Internet's Bot Takeover and Introducing AI @ Work",
+      "8. The Download: Changing Hollywood's Longevity Narrative",
+      "9. Why People Aren't Always Onboard With Longevity Research",
+      "10. Longevity Seekers Are Usually the Bad Guys. One Couple Wants to Flip the Script."
+    ]
+  },
+  {
     "date": "2026-12-18",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1224,26 +1245,6 @@
       "8. The Download: COP31's Climate Challenge and the Quest for Immortality",
       "9. What to Know About This Year's UN Climate Talks",
       "10. Evolving Metal Extraction Processes"
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-15",
-    "titleZh": "AI资讯晚报 | 2026-11-15",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-15",
-    "slug": "news-2026-11-15-evening",
-    "headlines": [
-      "1. Nvidia Privately Confirmed Chip-Tracking Capability While Publicly Doubting It",
-      "2. The Data Center Backlash May Really Be About Electricity",
-      "3. Silicon Valley's Futurism Got the Midterms Wrong",
-      "4. Brain-Implant Trial Volunteers Demand More Autonomy and Fewer NDAs",
-      "5. Pelosi's Successor Puts AI Regulation in the Crosshairs",
-      "6. Weighing the Risks of Open AI",
-      "7. The Quest for Cognitive Immortality",
-      "8. COP31 and the Climate Challenge Facing AI",
-      "9. Evolving Metal Extraction Processes"
     ]
   }
 ]
