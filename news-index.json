@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-19",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-19",
+    "titleZh": "AI资讯早报 | 2026-12-19",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-19",
+    "slug": "news-2026-12-19-morning",
+    "headlines": [
+      "1. Bots Have Officially Taken Over the Internet — and the Data Proves It",
+      "2. The Shocking Methane Math of the Data Center Boom",
+      "3. China's Rare Earth Grip: The Quiet Chokepoint in the AI Supply Chain",
+      "4. 2026 in 10 Charts: The Year AI Grew Up (and Got Complicated)",
+      "5. Modernizing Enterprise Infrastructure for AI: The Unsexy Work That Matters",
+      "6. AI Is Rewriting Hollywood's Longevity Narrative",
+      "7. Why People Aren't Always On Board with Longevity Research",
+      "8. The Download: AI @ Work — A New Editorial Series on the Future of Labor",
+      "9. Longevity Seekers as Villains: One Couple's Attempt to Flip the Script",
+      "10. The Download: AI's Year in Charts and China's Rare Earth Leverage"
+    ]
+  },
+  {
+    "date": "2026-12-19",
     "slot": "evening",
     "slotLabel": "晚报",
     "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-19",
@@ -1224,27 +1245,6 @@
       "8. The Download: Testing Tech Promises and the Search for Cognitive Immortality",
       "9. The Download: COP31's Climate Challenge and the Immortality Quest",
       "10. What to Know About This Year's UN Climate Talks"
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-16",
-    "titleZh": "AI资讯晚报 | 2026-11-16",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-16",
-    "slug": "news-2026-11-16-evening",
-    "headlines": [
-      "1. Nvidia Privately Confirmed It Could Track Chips to Fight Smuggling — While Publicly Questioning Feasibility",
-      "2. The Download: Silicon Valley's Blind Spot and Nvidia's Chip-Tracking Plan",
-      "3. Silicon Valley Claims to Know the Future. So Why Did It Get the Midterms So Wrong?",
-      "4. More Autonomy, Fewer NDAs: Volunteers Have New Requests for Brain Implant Trials",
-      "5. The Backlash About Data Centers Might Really Just Be About Electricity",
-      "6. The Download: Pelosi's Successor Targets AI, and Data Centers Face Power Woes",
-      "7. The Download: Preserving Minds and Weighing Open AI Risks",
-      "8. The Download: COP31's Climate Challenge and the Quest for Immortality",
-      "9. What to Know About This Year's UN Climate Talks",
-      "10. Evolving Metal Extraction Processes"
     ]
   }
 ]
