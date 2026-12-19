@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-20",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-20",
+    "titleZh": "AI资讯晚报 | 2026-12-20",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-20",
+    "slug": "news-2026-12-20-evening",
+    "headlines": [
+      "1. The Shocking Methane Math of the Data Center Boom",
+      "2. Bots Have Taken Over the Internet. The Data Confirms It",
+      "3. These 10 Charts Show What Changed in AI in 2026",
+      "4. Why Is the World So Worried About China's Control of Rare Earths?",
+      "5. Modernizing Enterprise Infrastructure for AI",
+      "6. The Download: Changing Hollywood's Longevity Narrative",
+      "7. Why People Aren't Always on Board with Longevity Research",
+      "8. The Download: The Internet's Bot Takeover and Introducing AI @ Work",
+      "9. The Download: AI's Year in 10 Charts and China's Grip on Rare Earths",
+      "10. Longevity Seekers Are Usually the Bad Guys. One Couple Wants to Flip the Script."
+    ]
+  },
+  {
     "date": "2026-12-19",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1223,27 +1244,6 @@
       "7. The Download: Silicon Valley's Blind Spot and Nvidia's Chip-Tracking Plan",
       "8. The Download: Testing Tech Promises and the Quest for Cognitive Immortality",
       "9. COP31 Climate Talks and the Quest for Immortality",
-      "10. What to Know About This Year's UN Climate Talks"
-    ]
-  },
-  {
-    "date": "2026-11-17",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-17",
-    "titleZh": "AI资讯早报 | 2026-11-17",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-17",
-    "slug": "news-2026-11-17-morning",
-    "headlines": [
-      "1. Nvidia Privately Confirmed Chip-Tracking Capability While Publicly Questioning Feasibility",
-      "2. The Open-Source Movement Wants Jensen Huang Back",
-      "3. Building Trustworthy AI by Fencing It In, Not Predicting It",
-      "4. Silicon Valley's Midterm Predictions Missed Badly — and the Blame Game Is On",
-      "5. Building AI That Can Work Across the Enterprise",
-      "6. Brain Implant Trial Volunteers Demand More Autonomy and Fewer NDAs",
-      "7. The Download: Nvidia's Chip-Tracking Plan and Silicon Valley's Blind Spot",
-      "8. The Download: Testing Tech Promises and the Search for Cognitive Immortality",
-      "9. The Download: COP31's Climate Challenge and the Immortality Quest",
       "10. What to Know About This Year's UN Climate Talks"
     ]
   }
