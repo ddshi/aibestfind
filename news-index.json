@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-20",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-20",
+    "titleZh": "AI资讯早报 | 2026-12-20",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-20",
+    "slug": "news-2026-12-20-morning",
+    "headlines": [
+      "1. The Shocking Methane Math of the Data Center Boom",
+      "2. Bots Have Taken Over the Internet. The Data Confirms It.",
+      "3. These 10 Charts Show What Changed in AI in 2026",
+      "4. Why Is the World So Worried About China's Control of Rare Earths?",
+      "5. Modernizing Enterprise Infrastructure for AI",
+      "6. The Download: AI's Year in 10 Charts and China's Grip on Rare Earths",
+      "7. The Download: The Internet's Bot Takeover and Introducing AI @ Work",
+      "8. Longevity Seekers Are Usually the Bad Guys. One Couple Wants to Flip the Script.",
+      "9. Why People Aren't Always on Board With Longevity Research",
+      "10. The Download: Changing Hollywood's Longevity Narrative"
+    ]
+  },
+  {
+    "date": "2026-12-20",
     "slot": "evening",
     "slotLabel": "晚报",
     "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-20",
@@ -1224,27 +1245,6 @@
       "8. The Download: Testing Tech Promises and Searching for Cognitive Immortality",
       "9. Hydropower Hit Record Lows in the US Southwest This Summer",
       "10. Research Reports"
-    ]
-  },
-  {
-    "date": "2026-11-17",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-17",
-    "titleZh": "AI资讯晚报 | 2026-11-17",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-17",
-    "slug": "news-2026-11-17-evening",
-    "headlines": [
-      "1. Nvidia Privately Confirmed Chip-Tracking Capability Despite Public Doubts",
-      "2. Silicon Valley's Midterm Predictions Miss the Mark",
-      "3. The Open-Source Movement Wants Jensen Huang Back",
-      "4. A New Framework for Trustworthy AI: Fence It In, Don't Predict It",
-      "5. Building AI That Actually Works Across the Enterprise",
-      "6. Brain Implant Volunteers Demand More Autonomy, Fewer NDAs",
-      "7. The Download: Silicon Valley's Blind Spot and Nvidia's Chip-Tracking Plan",
-      "8. The Download: Testing Tech Promises and the Quest for Cognitive Immortality",
-      "9. COP31 Climate Talks and the Quest for Immortality",
-      "10. What to Know About This Year's UN Climate Talks"
     ]
   }
 ]
