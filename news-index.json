@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-21",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-21",
+    "titleZh": "AI资讯晚报 | 2026-12-21",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-21",
+    "slug": "news-2026-12-21-evening",
+    "headlines": [
+      "1. Bots Have Officially Taken Over the Internet — and the Data Proves It",
+      "2. The Shocking Methane Math of the Data Center Boom",
+      "3. China's Rare Earth Grip: The AI Industry's Most Vulnerable Chokepoint",
+      "4. Ten Charts That Define AI's Transformative Year in 2026",
+      "5. Modernizing Enterprise Infrastructure for AI — A Practical Blueprint",
+      "6. AI in Biology: Anthropic's Claude Enters the Lab",
+      "7. Hollywood's Longevity Narrative Gets a Rewrite",
+      "8. Why the Public Isn't Always On Board with Longevity Research",
+      "9. The Download: AI @ Work — A New Editorial Series",
+      "10. Longevity Seekers as Villains: One Couple's Mission to Flip the Script"
+    ]
+  },
+  {
     "date": "2026-12-20",
     "slot": "morning",
     "slotLabel": "早报",
@@ -1219,27 +1240,6 @@
       "3. Building Trustworthy AI by Fencing It In, Not Predicting It",
       "4. Building AI That Can Work Across the Enterprise",
       "5. Roundtables: Inside the Quest for Cognitive Immortality",
-      "6. More Autonomy, Fewer NDAs: Volunteers Have New Requests for Brain Implant Trials",
-      "7. The Download: Silicon Valley's Blind Spot and Nvidia's Chip-Tracking Plan",
-      "8. The Download: Testing Tech Promises and Searching for Cognitive Immortality",
-      "9. Hydropower Hit Record Lows in the US Southwest This Summer",
-      "10. Research Reports"
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-18",
-    "titleZh": "AI资讯早报 | 2026-11-18",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-18",
-    "slug": "news-2026-11-18-morning",
-    "headlines": [
-      "1. The Open-Source Movement Wants Jensen Huang Back",
-      "2. Building Trustworthy AI by Fencing It In, Not Predicting It",
-      "3. Inside the Quest for Cognitive Immortality",
-      "4. Building AI That Can Work Across the Enterprise",
-      "5. The Download: Jensen Huang's Open-Source Dilemma and Cognitive Immortality",
       "6. More Autonomy, Fewer NDAs: Volunteers Have New Requests for Brain Implant Trials",
       "7. The Download: Silicon Valley's Blind Spot and Nvidia's Chip-Tracking Plan",
       "8. The Download: Testing Tech Promises and Searching for Cognitive Immortality",
