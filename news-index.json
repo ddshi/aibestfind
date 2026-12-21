@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-22",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-22",
+    "titleZh": "AI资讯早报 | 2026-12-22",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-22",
+    "slug": "news-2026-12-22-morning",
+    "headlines": [
+      "1. Biologists Sense an AI Reckoning Ahead",
+      "2. The Shocking Methane Math of the Data Center Boom",
+      "3. Why the World Is So Worried About China's Control of Rare Earths",
+      "4. These 10 Charts Show What Changed in AI in 2026",
+      "5. The Six Worst Technologies of 2026",
+      "6. The Download: AI's Hidden Methane Problem and Our Hunt for Young Innovators",
+      "7. The Download: AI's Year in 10 Charts and China's Grip on Rare Earths",
+      "8. Why People Aren't Always on Board with Longevity Research",
+      "9. Longevity Seekers Are Usually the Bad Guys. One Couple Wants to Flip the Script.",
+      "10. The Download: Changing Hollywood's Longevity Narrative"
+    ]
+  },
+  {
     "date": "2026-12-21",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1224,27 +1245,6 @@
       "8. Hydropower Hit Record Lows in the US Southwest This Summer",
       "9. Research Reports",
       "10. The Download: Testing Tech Promises and Searching for Cognitive Immortality"
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-18",
-    "titleZh": "AI资讯晚报 | 2026-11-18",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-18",
-    "slug": "news-2026-11-18-evening",
-    "headlines": [
-      "1. The Open-Source Movement Wants Jensen Huang Back",
-      "2. The Download: Jensen Huang's Open-Source Dilemma and Cognitive Immortality",
-      "3. Building Trustworthy AI by Fencing It In, Not Predicting It",
-      "4. Building AI That Can Work Across the Enterprise",
-      "5. Roundtables: Inside the Quest for Cognitive Immortality",
-      "6. More Autonomy, Fewer NDAs: Volunteers Have New Requests for Brain Implant Trials",
-      "7. The Download: Silicon Valley's Blind Spot and Nvidia's Chip-Tracking Plan",
-      "8. The Download: Testing Tech Promises and Searching for Cognitive Immortality",
-      "9. Hydropower Hit Record Lows in the US Southwest This Summer",
-      "10. Research Reports"
     ]
   }
 ]
