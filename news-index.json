@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-23",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-23",
+    "titleZh": "AI资讯晚报 | 2026-12-23",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-23",
+    "slug": "news-2026-12-23-evening",
+    "headlines": [
+      "1. Biologists Sense an AI Reckoning Ahead",
+      "2. The Shocking Methane Math of the Data Center Boom",
+      "3. AI in Science: 5 Existential Questions, Answered",
+      "4. The Six Worst Technologies of 2026",
+      "5. MIT Technology Review's Most Popular Stories of 2026",
+      "6. AI's Hidden Methane Problem (The Download)",
+      "7. Longevity Seekers Are Usually the Bad Guys—One Couple Wants to Flip the Script",
+      "8. Why People Aren't Always On Board with Longevity Research",
+      "9. The Download: The Year's Worst Tech and Biology's AI Reckoning",
+      "10. Changing Hollywood's Longevity Narrative"
+    ]
+  },
+  {
+    "date": "2026-12-23",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-23",
@@ -1224,27 +1245,6 @@
       "7. What a Billion-Dollar Deal Says About the US Battery Market",
       "8. Hydropower Hit Record Lows in the US Southwest This Summer",
       "9. The Download: A Living Liver, a Billion-Dollar Battery Deal, and AI Hype"
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-20",
-    "titleZh": "AI资讯早报 | 2026-11-20",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-20",
-    "slug": "news-2026-11-20-morning",
-    "headlines": [
-      "1. A Human Liver Has Been Kept Alive Outside the Body for a Record Seven Weeks",
-      "2. What a Billion-Dollar Deal Says About the US Battery Market",
-      "3. The AI Hype Index: AI Is Everywhere",
-      "4. This Smell Startup Says Its AI Nose Is as Good as a Human's",
-      "5. The Download: Jensen Huang's Open-Source Dilemma and Cognitive Immortality",
-      "6. Roundtables: Inside the Quest for Cognitive Immortality",
-      "7. The Download: AI Learns to Smell and Hydropower Struggles",
-      "8. Hydropower Hit Record Lows in the US Southwest This Summer",
-      "9. The Download: A Living Liver, a Billion-Dollar Battery Deal, and AI Hype",
-      "10. Research Reports"
     ]
   }
 ]
