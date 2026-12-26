@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-27",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-27",
+    "titleZh": "AI资讯晚报 | 2026-12-27",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-27",
+    "slug": "news-2026-12-27-evening",
+    "headlines": [
+      "1. AI in Science: 5 Existential Questions, Answered",
+      "2. The Download: Science's Existential AI Crisis and the Right to Know",
+      "3. AI Is Giving People an Extreme Case of Future Shock",
+      "4. Federal Surveillance Video Could Reveal the Truth About Border Deaths — But Local Investigators Don't See It",
+      "5. See the Data Behind Our Investigation of Deaths at the Border",
+      "6. The Download: The Year's Worst Tech and Biology's AI Reckoning",
+      "7. Tiny Trackers Are Unlocking the Lives of Insects",
+      "8. MIT Technology Review's Most Popular Stories of 2026",
+      "9. This Astrophysicist's Techniques Could Reveal the Very First Stars",
+      "10. The Problem With Crop-Based Jet Fuel"
+    ]
+  },
+  {
     "date": "2026-12-26",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1225,26 +1246,6 @@
       "8. Hydropower Hit Record Lows in the US Southwest This Summer",
       "9. The Download: AI Learns to Smell and Hydropower Struggles",
       "10. The Download: A Living Liver, a Billion-Dollar Battery Deal, and AI Hype"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-22",
-    "titleZh": "AI资讯早报 | 2026-11-22",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-22",
-    "slug": "news-2026-11-22-morning",
-    "headlines": [
-      "1. The Most Misunderstood Graph in AI Just Got a Major Update",
-      "2. This Smell Startup Says Its AI Nose Is as Good as a Human's",
-      "3. The AI Hype Index: AI Is Everywhere",
-      "4. Inside the Quest to Make Our Minds Immortal",
-      "5. AI Learns to Smell — and Hydropower Struggles",
-      "6. Hydropower Hit Record Lows in the US Southwest This Summer",
-      "7. A Human Liver Has Been Kept Alive Outside the Body for a Record Seven Weeks",
-      "8. What a Billion-Dollar Deal Says About the US Battery Market",
-      "9. The Download: A Living Liver, a Billion-Dollar Battery Deal, and AI Hype"
     ]
   }
 ]
