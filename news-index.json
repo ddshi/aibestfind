@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-29",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-29",
+    "titleZh": "AI资讯早报 | 2026-12-29",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-29",
+    "slug": "news-2026-12-29-morning",
+    "headlines": [
+      "1. AI Is Giving People an Extreme Case of Future Shock",
+      "2. The Download: Science's Existential AI Crisis and the Right to Know",
+      "3. The Download: The Year's Worst Tech and Biology's AI Reckoning",
+      "4. This Invisible Light Could Make Indoor Air Safer",
+      "5. Tiny Trackers Are Unlocking the Lives of Insects",
+      "6. Federal Surveillance Video Could Reveal the Truth About Border Deaths. But Local Investigators Don't See It.",
+      "7. See the Data Behind Our Investigation of Deaths at the Border",
+      "8. What's Next in Space for 2027",
+      "9. The Problem with Crop-Based Jet Fuel",
+      "10. This Astrophysicist's Techniques Could Reveal the Very First Stars"
+    ]
+  },
+  {
     "date": "2026-12-28",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1219,27 +1240,6 @@
       "2. This Smell Startup Says Its AI Nose Is as Good as a Human's",
       "3. The AI Hype Index: AI Is Everywhere",
       "4. The Download: Inside the Quest to Make Our Minds Immortal",
-      "5. Roundtables: Inside the Quest for Cognitive Immortality",
-      "6. A Human Liver Has Been Kept Alive Outside the Body for a Record Seven Weeks",
-      "7. What a Billion-Dollar Deal Says About the US Battery Market",
-      "8. Hydropower Hit Record Lows in the US Southwest This Summer",
-      "9. The Download: AI Learns to Smell and Hydropower Struggles",
-      "10. The Download: A Living Liver, a Billion-Dollar Battery Deal, and AI Hype"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-23",
-    "titleZh": "AI资讯早报 | 2026-11-23",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-23",
-    "slug": "news-2026-11-23-morning",
-    "headlines": [
-      "1. This Smell Startup Says Its AI Nose Is as Good as a Human's",
-      "2. The AI Hype Index: AI Is Everywhere",
-      "3. The Most Misunderstood Graph in AI Just Got a Major Update",
-      "4. Inside the Quest to Make Our Minds Immortal",
       "5. Roundtables: Inside the Quest for Cognitive Immortality",
       "6. A Human Liver Has Been Kept Alive Outside the Body for a Record Seven Weeks",
       "7. What a Billion-Dollar Deal Says About the US Battery Market",
