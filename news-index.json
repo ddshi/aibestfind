@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-30",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-30",
+    "titleZh": "AI资讯早报 | 2026-12-30",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-30",
+    "slug": "news-2026-12-30-morning",
+    "headlines": [
+      "1. Science Faces an \"Existential AI Crisis\" as Trust in Research Erodes",
+      "2. AI Is Giving People an \"Extreme Case of Future Shock\"",
+      "3. Four Predictions for Cybersecurity in 2027: AI Takes Center Stage",
+      "4. What's Next in Space for 2027: AI Meets the Final Frontier",
+      "5. How Will We Know When We've Found Life Beyond Earth? The AI Angle",
+      "6. Federal Surveillance Video Could Reveal the Truth About Border Deaths—But Local Investigators Don't See It",
+      "7. See the Data Behind the Investigation of Deaths at the Border",
+      "8. The Problem with Crop-Based Jet Fuel: A Cautionary Tale for AI-Driven Sustainability",
+      "9. Tiny Trackers Are Unlocking the Lives of Insects—With AI in the Loop",
+      "10. This Invisible Light Could Make Indoor Air Safer—and AI Is Helping Optimize It"
+    ]
+  },
+  {
     "date": "2026-12-29",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1225,27 +1246,6 @@
       "8. A Human Liver Has Been Kept Alive Outside the Body for a Record Seven Weeks",
       "9. What a Billion-Dollar Deal Says About the US Battery Market",
       "10. The AI Hype Index: AI Is Everywhere"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-24",
-    "titleZh": "AI资讯早报 | 2026-11-24",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-24",
-    "slug": "news-2026-11-24-morning",
-    "headlines": [
-      "1. A Legendary Philosopher Isn't Buying Anthropic's Consciousness Argument",
-      "2. The Most Misunderstood Graph in AI Just Got a Major Update",
-      "3. AI's Judgment Problem Takes Center Stage",
-      "4. The AI Hype Index: AI Is Everywhere",
-      "5. AI Learns to Smell",
-      "6. Why Using Rocks for Carbon Removal Could Eventually Reduce Crop Growth",
-      "7. Inside the Quest to Make Our Minds Immortal",
-      "8. A Billion-Dollar Deal and What It Says About the US Battery Market",
-      "9. A Human Liver Kept Alive Outside the Body for Seven Weeks",
-      "10. The Download: A Living Liver, a Battery Deal, and AI Hype"
     ]
   }
 ]
