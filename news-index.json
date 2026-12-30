@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-30",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-30",
+    "titleZh": "AI资讯晚报 | 2026-12-30",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-12-30",
+    "slug": "news-2026-12-30-evening",
+    "headlines": [
+      "1. Science Faces an Existential AI Crisis as Trust and Rigor Come Under Fire",
+      "2. AI Is Giving People an Extreme Case of Future Shock",
+      "3. Four Predictions for Cybersecurity in 2027",
+      "4. Federal Surveillance Video Could Reveal Border Deaths — But Local Investigators Never See It",
+      "5. See the Data Behind MIT Technology Review's Border Deaths Investigation",
+      "6. This Invisible Light Could Make Indoor Air Safer",
+      "7. What's Next in Space for 2027",
+      "8. Tiny Trackers Are Unlocking the Lives of Insects",
+      "9. How Will We Know When We've Found Life Beyond Earth?",
+      "10. The Problem With Crop-Based Jet Fuel"
+    ]
+  },
+  {
+    "date": "2026-12-30",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-30",
@@ -1225,27 +1246,6 @@
       "8. Inside the Quest to Make Our Minds Immortal",
       "9. A Human Liver Kept Alive Outside the Body for a Record Seven Weeks",
       "10. The Download: A Living Liver, a Billion-Dollar Battery Deal, and AI Hype"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-24",
-    "titleZh": "AI资讯晚报 | 2026-11-24",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-24",
-    "slug": "news-2026-11-24-evening",
-    "headlines": [
-      "1. Data Centers Are Getting Their Own Natural Gas Power Plants",
-      "2. A Legendary Philosopher Isn't Buying Anthropic's Consciousness Argument",
-      "3. The Download: AI's Judgment Problem and Carbon Removal's Crop Threat",
-      "4. Why Using Rocks for Carbon Removal Could Eventually Reduce Crop Growth",
-      "5. The Most Misunderstood Graph in AI Just Got a Major Update",
-      "6. The Download: Inside the Quest to Make Our Minds Immortal",
-      "7. The Download: A Living Liver, a Billion-Dollar Battery Deal, and AI Hype",
-      "8. A Human Liver Has Been Kept Alive Outside the Body for a Record Seven Weeks",
-      "9. What a Billion-Dollar Deal Says About the US Battery Market",
-      "10. The AI Hype Index: AI Is Everywhere"
     ]
   }
 ]
