@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-31",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-31",
+    "titleZh": "AI资讯早报 | 2026-12-31",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-12-31",
+    "slug": "news-2026-12-31-morning",
+    "headlines": [
+      "1. AI Is Giving People an Extreme Case of Future Shock — And It's a Warning Sign",
+      "2. Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "3. Four Predictions for Cybersecurity in 2027",
+      "4. Job Titles of the Future: Neural Implant Trainer",
+      "5. How Will We Know When We've Found Life Beyond Earth?",
+      "6. What's Next in Space for 2027",
+      "7. Tiny Trackers Are Unlocking the Lives of Insects",
+      "8. This Invisible Light Could Make Indoor Air Safer",
+      "9. The Problem with Crop-Based Jet Fuel",
+      "10. Here Are the Climate Highs and Lows of 2026"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1225,27 +1246,6 @@
       "8. A Human Liver Kept Alive Outside the Body for a Record Seven Weeks",
       "9. The Download: AI's Gas Boom and a Consciousness Reality Check",
       "10. Inside the Quest to Make Our Minds Immortal"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-25",
-    "titleZh": "AI资讯早报 | 2026-11-25",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-25",
-    "slug": "news-2026-11-25-morning",
-    "headlines": [
-      "1. Data Centers Are Getting Their Own Natural Gas Power Plants",
-      "2. A Legendary Philosopher Isn't Buying Anthropic's Consciousness Argument",
-      "3. The Most Misunderstood Graph in AI Just Got a Major Update",
-      "4. Raising the Stakes for Enterprise Networks with AI Modernization",
-      "5. AI's Judgment Problem Takes Center Stage",
-      "6. AI's Gas Power Boom, Summarized",
-      "7. Why Using Rocks for Carbon Removal Could Eventually Reduce Crop Growth",
-      "8. Inside the Quest to Make Our Minds Immortal",
-      "9. A Human Liver Kept Alive Outside the Body for a Record Seven Weeks",
-      "10. The Download: A Living Liver, a Billion-Dollar Battery Deal, and AI Hype"
     ]
   }
 ]
