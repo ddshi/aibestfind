@@ -1,5 +1,26 @@
 [
   {
+    "date": "2027-01-01",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2027 | 2027-01-01",
+    "titleZh": "AI资讯早报 | 2027-01-01",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2027 | 2027-01-01",
+    "slug": "news-2027-01-01-morning",
+    "headlines": [
+      "1. Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "2. AI Is Giving People an Extreme Case of Future Shock",
+      "3. Four Predictions for Cybersecurity in 2027",
+      "4. How Copenhagen Charts a Path Forward for Clean Shipping",
+      "5. Job Titles of the Future: Neural Implant Trainer",
+      "6. This Invisible Light Could Make Indoor Air Safer",
+      "7. What's Next in Space for 2027",
+      "8. Here Are the Climate Highs and Lows of 2026",
+      "9. Tiny Trackers Are Unlocking the Lives of Insects",
+      "10. How Will We Know When We've Found Life Beyond Earth?"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1224,27 +1245,6 @@
       "7. AI's Judgment Problem Takes Center Stage",
       "8. Carbon Removal Method Could Threaten Global Crop Yields",
       "9. Firefighting for Permafrost: A Climate Frontier",
-      "10. The Download: AI's Gas Boom and a Consciousness Reality Check"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-26",
-    "titleZh": "AI资讯早报 | 2026-11-26",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-26",
-    "slug": "news-2026-11-26-morning",
-    "headlines": [
-      "1. Data Centers Are Driving a US Natural-Gas Boom",
-      "2. AI Is Straining America's Open Records Systems",
-      "3. A Legendary Philosopher Isn't Buying Anthropic's Consciousness Argument",
-      "4. The Most Misunderstood Graph in AI Just Got a Major Update",
-      "5. Data Centers Are Getting Their Own Natural Gas Power Plants",
-      "6. AI's Judgment Problem Takes Center Stage",
-      "7. Enhanced Rock Weathering Could Threaten Crop Growth",
-      "8. The Quest to Make Our Minds Immortal",
-      "9. Firefighting for Permafrost",
       "10. The Download: AI's Gas Boom and a Consciousness Reality Check"
     ]
   }
