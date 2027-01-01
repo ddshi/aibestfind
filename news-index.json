@@ -1,6 +1,27 @@
 [
   {
     "date": "2027-01-01",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2027 | 2027-01-01",
+    "titleZh": "AI资讯晚报 | 2027-01-01",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2027 | 2027-01-01",
+    "slug": "news-2027-01-01-evening",
+    "headlines": [
+      "1. MIT Technology Review Unveils the 10 Breakthrough Technologies of 2027",
+      "2. AI Is Giving People an Extreme Case of Future Shock",
+      "3. Four Predictions for Cybersecurity in 2027",
+      "4. Job Titles of the Future: Neural Implant Trainer",
+      "5. What's Next in Space for 2027",
+      "6. Tiny Trackers Are Unlocking the Lives of Insects",
+      "7. How Copenhagen Charts a Path Forward for Clean Shipping",
+      "8. This Invisible Light Could Make Indoor Air Safer",
+      "9. How Will We Know When We've Found Life Beyond Earth?",
+      "10. Here Are the Climate Highs and Lows of 2026"
+    ]
+  },
+  {
+    "date": "2027-01-01",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2027 | 2027-01-01",
@@ -1225,27 +1246,6 @@
       "6. Data Centers Are Getting Their Own Natural-Gas Power Plants",
       "7. Why Using Rocks for Carbon Removal Could Eventually Reduce Crop Growth",
       "8. Firefighting for Permafrost: A New Front in Climate Tech"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-26",
-    "titleZh": "AI资讯晚报 | 2026-11-26",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-26",
-    "slug": "news-2026-11-26-evening",
-    "headlines": [
-      "1. Bionic Hands That Restore Touch Signal a New Era for Embodied AI",
-      "2. Data Centers Are Fueling a US Natural-Gas Boom",
-      "3. AI Is Overwhelming America's Open Records Systems",
-      "4. A Legendary Philosopher Pushes Back on Anthropic's Consciousness Claims",
-      "5. Data Centers Are Building Their Own Natural-Gas Power Plants",
-      "6. The Most Misunderstood Graph in AI Just Got a Major Update",
-      "7. AI's Judgment Problem Takes Center Stage",
-      "8. Carbon Removal Method Could Threaten Global Crop Yields",
-      "9. Firefighting for Permafrost: A Climate Frontier",
-      "10. The Download: AI's Gas Boom and a Consciousness Reality Check"
     ]
   }
 ]
