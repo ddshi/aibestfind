@@ -1,5 +1,26 @@
 [
   {
+    "date": "2027-01-02",
+    "slot": "morning",
+    "slotLabel": "早报",
+    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2027 | 2027-01-02",
+    "titleZh": "AI资讯早报 | 2027-01-02",
+    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2027 | 2027-01-02",
+    "slug": "news-2027-01-02-morning",
+    "headlines": [
+      "1. MIT Technology Review Unveils the 10 Breakthrough Technologies of 2027",
+      "2. Four Predictions for Cybersecurity in 2027",
+      "3. Job Titles of the Future: Neural Implant Trainer",
+      "4. Far-UVC Light Could Make Indoor Air Safer",
+      "5. What's Next in Space for 2027",
+      "6. How Copenhagen Charts a Path Forward for Clean Shipping",
+      "7. Tiny Trackers Are Unlocking the Lives of Insects",
+      "8. How Will We Know When We've Found Life Beyond Earth?",
+      "9. The Climate Highs and Lows of 2026",
+      "10. Fiction: Until Breathing Feels Good"
+    ]
+  },
+  {
     "date": "2027-01-01",
     "slot": "evening",
     "slotLabel": "晚报",
@@ -1227,25 +1248,6 @@
       "8. The Download: AI's Gas Power Boom and a Consciousness Reality Check",
       "9. The Download: AI Swamping Open Records, and Firefighting for Permafrost",
       "10. The Download: Better Bionic Hands and AI's Natural-Gas Boom"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "morning",
-    "slotLabel": "早报",
-    "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-27",
-    "titleZh": "AI资讯早报 | 2026-11-27",
-    "title": "AI News Morning Brief: Latest AI Updates & New Tools in 2026 | 2026-11-27",
-    "slug": "news-2026-11-27-morning",
-    "headlines": [
-      "1. Data Centers Are Driving a US Natural-Gas Boom — and Building Their Own Power Plants",
-      "2. AI Is Overwhelming America's Open Records Systems",
-      "3. A Legendary Philosopher Isn't Buying Anthropic's Consciousness Argument",
-      "4. The Next Generation of Bionic Hands Can Actually Feel",
-      "5. AI's Judgment Problem: When Models Get It Wrong, Who's Accountable?",
-      "6. Data Centers Are Getting Their Own Natural-Gas Power Plants",
-      "7. Why Using Rocks for Carbon Removal Could Eventually Reduce Crop Growth",
-      "8. Firefighting for Permafrost: A New Front in Climate Tech"
     ]
   }
 ]
