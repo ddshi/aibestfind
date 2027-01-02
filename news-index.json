@@ -1,6 +1,27 @@
 [
   {
     "date": "2027-01-02",
+    "slot": "evening",
+    "slotLabel": "晚报",
+    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2027 | 2027-01-02",
+    "titleZh": "AI资讯晚报 | 2027-01-02",
+    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2027 | 2027-01-02",
+    "slug": "news-2027-01-02-evening",
+    "headlines": [
+      "1. Copenhagen Charts a Path Forward for Clean Shipping",
+      "2. Four Predictions for Cybersecurity in 2027",
+      "3. Job Titles of the Future: Neural Implant Trainer",
+      "4. Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "5. This Invisible Light Could Make Indoor Air Safer",
+      "6. How Will We Know When We've Found Life Beyond Earth?",
+      "7. Here Are the Climate Highs and Lows of 2026",
+      "8. Tiny Trackers Are Unlocking the Lives of Insects",
+      "9. What's Next in Space for 2027",
+      "10. Until Breathing Feels Good"
+    ]
+  },
+  {
+    "date": "2027-01-02",
     "slot": "morning",
     "slotLabel": "早报",
     "titleEn": "AI News Morning Brief: Latest AI Updates & New Tools in 2027 | 2027-01-02",
@@ -1227,27 +1248,6 @@
       "8. The Download: Better bionic hands and AI's natural-gas boom",
       "9. The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "10. Our 2027 Innovators Under 35 competition is now open"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "evening",
-    "slotLabel": "晚报",
-    "titleEn": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-27",
-    "titleZh": "AI资讯晚报 | 2026-11-27",
-    "title": "AI News Evening Brief: Latest AI Updates & New Tools in 2026 | 2026-11-27",
-    "slug": "news-2026-11-27-evening",
-    "headlines": [
-      "1. Data Centers Are Getting Their Own Natural Gas Power Plants",
-      "2. How Data Centers Are Driving a US Natural-Gas Boom",
-      "3. AI Is Straining America's Open Records Systems",
-      "4. A Legendary Philosopher Isn't Buying Anthropic's Consciousness Argument",
-      "5. The Next Generation of Bionic Hands Is Here—and They Can Feel",
-      "6. Cutting-Edge Prosthetics Allow Researchers to Probe the Human Mind",
-      "7. The Download: AI's Judgment Problem and Carbon Removal's Crop Threat",
-      "8. The Download: AI's Gas Power Boom and a Consciousness Reality Check",
-      "9. The Download: AI Swamping Open Records, and Firefighting for Permafrost",
-      "10. The Download: Better Bionic Hands and AI's Natural-Gas Boom"
     ]
   }
 ]
